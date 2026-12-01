@@ -44,7 +44,7 @@
 - 上下文装配：`engine_dart/lib/src/task_runner.dart`
 - 改写沙箱：`engine/snevol/writing/rewrite.py`
 - 中文检索：`engine/snevol/project/retrieval.py`
-- 互动叙事协议：`igal-demo`（原仓库演示，已按白名单规则处理）
+- 互动叙事协议：见配套材料《岗位匹配与项目亮点分析.md》
 
 ## 脱敏说明
 
