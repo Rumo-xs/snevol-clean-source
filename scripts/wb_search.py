@@ -32,7 +32,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ENDPOINT = "https://copilot.tencent.com/agenttool/v1/search"
-DEFAULT_CRED = Path(r"E:/harness/1/jethub/data/config/key/credentials.yaml")
+DEFAULT_CRED = Path(r"<HARNESS_ROOT>/1/jethub/data/config/key/credentials.yaml")
 JWT_RE = re.compile(r"eyJ[A-Za-z0-9_\-]{20,}\.[A-Za-z0-9_\-]{20,}\.[A-Za-z0-9_\-]{10,}")
 
 

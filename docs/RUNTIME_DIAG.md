@@ -412,7 +412,7 @@ dart run tool/verify_job_flow.dart    # 13 例：中途查台账 + 重启恢复
 
 | 端口 | 进程 | wasm 解析位置 |
 |---|---|---|
-| **8399** | `E:/harness/1/jethub/jethub.exe`（SEA，12:19 启动） | `<jethub根>/qoder-auth-wasm.wasm` |
+| **8399** | `<HARNESS_ROOT>/1/jethub/jethub.exe`（SEA，12:19 启动） | `<jethub根>/qoder-auth-wasm.wasm` |
 | 8471 / 8472 | `node build/main.cjs`（14:32 启动） | `<jethub根>/build/qoder-auth-wasm.wasm` |
 
 两处文件 14:26 都补了，但 8399 的进程**启动于 12:19**，缓存了加载失败 ——

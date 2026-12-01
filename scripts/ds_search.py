@@ -28,7 +28,7 @@ import urllib.request
 from pathlib import Path
 
 BASE = "https://api.deepseek.com"
-DEFAULT_CRED = Path(r"E:/harness/1/jethub/data/config/key/credentials.yaml")
+DEFAULT_CRED = Path(r"<HARNESS_ROOT>/1/jethub/data/config/key/credentials.yaml")
 
 
 def resolve_key(explicit: str | None, cred: Path) -> str:

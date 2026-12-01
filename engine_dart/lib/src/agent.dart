@@ -755,7 +755,7 @@ class Agent {
         //
         // 实测（2026-11-20）：`agents.agent` 被配成 `jethub/qodercn/dfmodel`，
         // 而 JestHub 宿主目录缺 `qoder-auth-wasm.wasm` —— 界面上只有一行
-        // `ENOENT: no such file or directory, open 'E://harness//1//jethub//...'`。
+        // `ENOENT: no such file or directory, open '<HARNESS_ROOT>//1//jethub//...'`。
         // 用户完全看不出这是"模型通道坏了"还是"书稿坏了"，只能来问一句"这个怎么回事"。
         final text = _explainFailure(failure, modelRef);
         finish(error: text);

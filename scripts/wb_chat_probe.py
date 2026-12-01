@@ -31,7 +31,7 @@ from pathlib import Path
 
 HOST = "https://copilot.tencent.com"
 PATH = "/v2/chat/completions"
-DEFAULT_CRED = Path(r"E:/harness/1/jethub/data/config/key/credentials.yaml")
+DEFAULT_CRED = Path(r"<HARNESS_ROOT>/1/jethub/data/config/key/credentials.yaml")
 JWT_RE = re.compile(r"eyJ[A-Za-z0-9_\-]{20,}\.[A-Za-z0-9_\-]{20,}\.[A-Za-z0-9_\-]{10,}")
 
 HEADERS = {

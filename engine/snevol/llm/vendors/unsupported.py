@@ -3,7 +3,7 @@
 写这个不是为了凑数：模块里留一张"谁不能直连、为什么"的表，
 下次有人问"qoder 怎么不直连"时，不用再去翻 bundle 找证据。
 
-依据都来自宿主 bundle（`E:/harness/1/jethub/build/main.cjs`）里的注释，
+依据都来自宿主 bundle（`<HARNESS_ROOT>/1/jethub/build/main.cjs`）里的注释，
 它们是维护者实测后写下的，不是我的推断。
 """
 

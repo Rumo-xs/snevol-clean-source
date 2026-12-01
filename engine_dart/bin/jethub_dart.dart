@@ -10,7 +10,7 @@ Future<void> main(List<String> argv) async {
 
   final cred = argv.isNotEmpty
       ? argv[0]
-      : r'E:/harness/1/jethub/data/config/key/credentials.yaml';
+      : r'<HARNESS_ROOT>/1/jethub/data/config/key/credentials.yaml';
   final port = argv.length > 1 ? int.parse(argv[1]) : 8480;
 
   final gw = JethubDart(

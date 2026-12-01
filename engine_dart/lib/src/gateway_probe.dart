@@ -1,7 +1,7 @@
 /// JetHub 通道依赖自检与修复提示。
 ///
 /// 2026-11-20 的完整故障链：
-/// - 引擎的 `jethub` provider 指向 **8399**（`E:/harness/1/jethub/jethub.exe`，SEA 版），
+/// - 引擎的 `jethub` provider 指向 **8399**（`<HARNESS_ROOT>/1/jethub/jethub.exe`，SEA 版），
 ///   而 `JetHubHost` 管理的是 **8471 RPC / 8472 OpenAI 网关**（另一个 node 进程）。
 ///   **这是两个独立网关**，只重启 8472 那个没用。
 /// - SEA 版 `__filename` 是 exe 路径 → wasm 解析到 `<jethub 根>/qoder-auth-wasm.wasm`；
@@ -18,7 +18,7 @@ import 'paths.dart';
 
 
 class GatewayProbe {
-  GatewayProbe({this.root = 'E:/harness/1/jethub'});
+  GatewayProbe({this.root = '<HARNESS_ROOT>/1/jethub'});
 
   final String root;
 

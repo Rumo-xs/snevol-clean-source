@@ -24,7 +24,7 @@ from pathlib import Path
 from ..paths import LOG_DIR, REPO_ROOT, ensure_dirs
 
 # 仓库内副本优先；没有就用现役宿主（用户指定）。
-HARNESS_ROOT = Path("E:/harness/1/jethub")
+HARNESS_ROOT = Path("<HARNESS_ROOT>/1/jethub")
 
 def root() -> Path:
     """宿主目录：env → 仓库内 → HARNESS_ROOT。"""

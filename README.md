@@ -62,7 +62,7 @@ python scripts/dev.py --app-only       # 只开界面（引擎已在跑）
 ```bash
 # 1. 引擎依赖（首次）
 cd engine
-/e/prc/huanjing/python/python.exe -m venv .venv
+<SDK_ROOT>//python/python.exe -m venv .venv
 ./.venv/Scripts/python.exe -m pip install fastapi uvicorn httpx pydantic jsonschema -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 # 2. 起引擎
@@ -70,7 +70,7 @@ SNEVOL_HOME=./.runtime ./.venv/Scripts/python.exe -m snevol.main --port 8787 --t
 
 # 3. 起界面（另开一个终端）
 cd app
-/e/prc/huanjing/flutter/bin/flutter.bat build windows --debug
+<SDK_ROOT>//flutter/bin/flutter.bat build windows --debug
 ./build/windows/x64/runner/Debug/snevol.exe
 ```
 
@@ -81,7 +81,7 @@ cd app
 ```bash
 cd app
 env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY \
-  /e/prc/huanjing/flutter/bin/flutter.bat test
+  <SDK_ROOT>//flutter/bin/flutter.bat test
 
 # 引擎单测（137 条）
 env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY \
@@ -328,9 +328,9 @@ aggregate/auto
 > 它不是 GitHub 上的开源项目 —— 公开仓库里没有任何 LLM 网关叫 `jethub`
 > （同名的是 Home Assistant 的 fork 和 DOMjudge 判题机监控）。这份东西是本地自建的宿主。
 
-**宿主在哪**：仓库内 `jethub/` 已不存在，默认用现役宿主 `E:/harness/1/jethub`
+**宿主在哪**：仓库内 `jethub/` 已不存在，默认用现役宿主 `<HARNESS_ROOT>/1/jethub`
 （凭据池在它自己的 `data/`）。查目录顺序：`SNEVOL_JETHUB_ROOT` → 仓库内 `jethub/`
-→ `E:/harness/1/jethub`。想换宿主只设这一个环境变量。
+→ `<HARNESS_ROOT>/1/jethub`。想换宿主只设这一个环境变量。
 
 **接的方式**（`engine/snevol/llm/jethub_sidecar.py`）：
 

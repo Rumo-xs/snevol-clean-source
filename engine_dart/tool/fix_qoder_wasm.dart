@@ -3,7 +3,7 @@
 // 跑法：dart run tool/fix_qoder_wasm.dart
 //
 // 为什么两个都要处理（2026-11-20 实测）：
-// - 引擎的 `jethub` provider 指向 **8399** = `E:/harness/1/jethub/jethub.exe`（SEA）；
+// - 引擎的 `jethub` provider 指向 **8399** = `<HARNESS_ROOT>/1/jethub/jethub.exe`（SEA）；
 //   SEA 的 `__filename` 是 exe 路径 → wasm 在 `<jethub 根>/qoder-auth-wasm.wasm`。
 // - `JetHubHost` 管理 **8471 RPC / 8472 OpenAI** = `node build/main.cjs`；
 //   node 的 `__filename` 在 build/ → wasm 在 `<jethub 根>/build/qoder-auth-wasm.wasm`。
@@ -17,8 +17,8 @@ import 'dart:io';
 import '../lib/src/gateway_probe.dart';
 
 const sourceCandidates = [
-  'E:/harness/1/lib/qoder-auth-wasm.wasm',
-  'E:/harness/1/src/qoder-auth-wasm.wasm',
+  '<HARNESS_ROOT>/1/lib/qoder-auth-wasm.wasm',
+  '<HARNESS_ROOT>/1/src/qoder-auth-wasm.wasm',
 ];
 
 void main(List<String> args) async {
@@ -75,8 +75,8 @@ void main(List<String> args) async {
   }
 
   print('\n网关已停止。重新启动方式：');
-  print('  8399（SEA，引擎要走它）：E:/harness/1/jethub/jethub.exe');
-  print('  8471/8472（node）：E:/harness/1/jethub/start.bat 或 node build/main.cjs');
+  print('  8399（SEA，引擎要走它）：<HARNESS_ROOT>/1/jethub/jethub.exe');
+  print('  8471/8472（node）：<HARNESS_ROOT>/1/jethub/start.bat 或 node build/main.cjs');
   print('重启后可用 `dart run tool/_gw_probe_tmp.dart` 之类调用 GatewayProbe().diagnose() 复核。');
 }
 
