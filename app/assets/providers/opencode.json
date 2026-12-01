@@ -1,0 +1,867 @@
+{
+ "id": "opencode",
+ "label": "OpenCode Go",
+ "protocol": "openai",
+ "base_url": "https://opencode.ai/inference/go/v1",
+ "auth": {
+  "type": "bearer",
+  "key_ref": "OPENCODE_API_KEY"
+ },
+ "models": [
+  {
+   "id": "beam-free",
+   "api_id": "beam-free",
+   "label": "Beam Free",
+   "ctx_in": 1048576,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 3,
+    "json": 3,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "hy4-flash-free",
+   "api_id": "hy4-flash-free",
+   "label": "Hy4 flash Free",
+   "ctx_in": 1048576,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 4,
+    "json": 3,
+    "long_form": 5
+   },
+   "deprecated": false
+  },
+  {
+   "id": "iceman-contributor-free",
+   "api_id": "iceman-contributor-free",
+   "label": "Iceman Contributor Free",
+   "ctx_in": 262144,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 3,
+    "json": 3,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "longcat-2.5-free",
+   "api_id": "longcat-2.5-free",
+   "label": "LongCat 2.5 Free",
+   "ctx_in": 1000000,
+   "ctx_out": 262144,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 4,
+    "json": 4,
+    "long_form": 5
+   },
+   "deprecated": false
+  },
+  {
+   "id": "muse-spark-1.2-contributor",
+   "api_id": "muse-spark-1.2-contributor",
+   "label": "Muse Spark 1.2 Contributor",
+   "ctx_in": 1048576,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.1,
+    "output": 0.2,
+    "cached_input": 0.002
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 3,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "muse-spark-1.3-contributor",
+   "api_id": "muse-spark-1.3-contributor",
+   "label": "Muse Spark 1.3 Contributor",
+   "ctx_in": 1048576,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.1,
+    "output": 0.2,
+    "cached_input": 0.002
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 3,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "mimo-v2.6-flash",
+   "api_id": "mimo-v2.6-flash",
+   "label": "MiMo-V2.6-Flash",
+   "ctx_in": 1048576,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.14,
+    "output": 0.28,
+    "cached_input": 0.0028
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "claude-haiku-5-5",
+   "api_id": "claude-haiku-5-5",
+   "label": "Claude Haiku 5.5",
+   "ctx_in": 1000000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.1,
+    "output": 0.5,
+    "cached_input": 0.01
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 5,
+    "json": 5,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "gpt-6-luna",
+   "api_id": "gpt-6-luna",
+   "label": "GPT-6 Luna",
+   "ctx_in": 1050000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.1,
+    "output": 0.5,
+    "cached_input": 0.01
+   },
+   "quality": {
+    "planning": 5,
+    "prose": 4,
+    "json": 5,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qwen3.8-flash",
+   "api_id": "qwen3.8-flash",
+   "label": "Qwen3.8 Flash",
+   "ctx_in": 1000000,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.15,
+    "output": 0.47,
+    "cached_input": 0.016
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "glm-5.3-flash",
+   "api_id": "glm-5.3-flash",
+   "label": "GLM-5.3-Flash",
+   "ctx_in": 1000000,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.15,
+    "output": 0.5,
+    "cached_input": 0.03
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "hy3",
+   "api_id": "hy3",
+   "label": "Hy3",
+   "ctx_in": 256000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.14,
+    "output": 0.58,
+    "cached_input": 0.035
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 4,
+    "json": 3,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "deepseek-v4.1-flash",
+   "api_id": "deepseek-v4.1-flash",
+   "label": "DeepSeek V4.1 Flash 1017",
+   "ctx_in": 1000000,
+   "ctx_out": 384000,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.15,
+    "output": 0.6,
+    "cached_input": 0.003
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "minimax-m3.1-flash",
+   "api_id": "minimax-m3.1-flash",
+   "label": "MiniMax M3.1 Flash",
+   "ctx_in": 1000000,
+   "ctx_out": 512000,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.15,
+    "output": 0.6,
+    "cached_input": 0.015
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 4,
+    "json": 4,
+    "long_form": 5
+   },
+   "deprecated": false
+  },
+  {
+   "id": "mimo-v2.6-pro",
+   "api_id": "mimo-v2.6-pro",
+   "label": "MiMo-V2.6-Pro",
+   "ctx_in": 1048576,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.435,
+    "output": 0.87,
+    "cached_input": 0.003625
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "gpt-5.6-luna",
+   "api_id": "gpt-5.6-luna",
+   "label": "GPT-5.6 Luna",
+   "ctx_in": 1050000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.2,
+    "output": 1.2,
+    "cached_input": 0.02
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "longcat-2.0",
+   "api_id": "longcat-2.0",
+   "label": "LongCat-2.0",
+   "ctx_in": 1000000,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.006
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "minimax-m3",
+   "api_id": "minimax-m3",
+   "label": "MiniMax-M3",
+   "ctx_in": 1000000,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.3,
+    "output": 1.2,
+    "cached_input": 0.06
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qwen3.7-plus",
+   "api_id": "qwen3.7-plus",
+   "label": "Qwen3.7 Plus",
+   "ctx_in": 1000000,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.4,
+    "output": 1.6,
+    "cached_input": 0.04
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 5,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "deepseek-v4-pro",
+   "api_id": "deepseek-v4-pro",
+   "label": "DeepSeek V4 Pro",
+   "ctx_in": 1000000,
+   "ctx_out": 384000,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.66,
+    "output": 1.98,
+    "cached_input": 0.022
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 5,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "hy4",
+   "api_id": "hy4",
+   "label": "Hy4",
+   "ctx_in": 1048576,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.834,
+    "output": 2.501,
+    "cached_input": 0.042
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "hy4-preview",
+   "api_id": "hy4-preview",
+   "label": "Hy4 preview",
+   "ctx_in": 1024000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.834,
+    "output": 2.501,
+    "cached_input": 0.042
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 4,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "step-5-preview",
+   "api_id": "step-5-preview",
+   "label": "Step 5 Preview",
+   "ctx_in": 1000000,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 1.0,
+    "output": 2.7,
+    "cached_input": 0.1
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 4,
+    "json": 4,
+    "long_form": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "kimi-k2.7-code",
+   "api_id": "kimi-k2.7-code",
+   "label": "Kimi K2.7 Code",
+   "ctx_in": 262144,
+   "ctx_out": 262144,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 0.95,
+    "output": 4.0,
+    "cached_input": 0.19
+   },
+   "quality": {
+    "planning": 3,
+    "prose": 3,
+    "json": 4,
+    "long_form": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "glm-5.2",
+   "api_id": "glm-5.2",
+   "label": "GLM-5.2",
+   "ctx_in": 1000000,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning"
+   ],
+   "price": {
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.26
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 5,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "glm-5.3",
+   "api_id": "glm-5.3",
+   "label": "GLM-5.3",
+   "ctx_in": 1000000,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning"
+   ],
+   "price": {
+    "input": 1.4,
+    "output": 4.4,
+    "cached_input": 0.26
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 5,
+    "json": 5,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qwen4-max",
+   "api_id": "qwen4-max",
+   "label": "Qwen4 Max",
+   "ctx_in": 1000000,
+   "ctx_out": 262144,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 1.5,
+    "output": 4.5,
+    "cached_input": 0.075
+   },
+   "quality": {
+    "planning": 5,
+    "prose": 5,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "grok-4.7",
+   "api_id": "grok-4.7",
+   "label": "Grok 4.7",
+   "ctx_in": 500000,
+   "ctx_out": 500000,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 2.0,
+    "output": 6.0,
+    "cached_input": 0.5
+   },
+   "quality": {
+    "planning": 5,
+    "prose": 3,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qwen3.8-max",
+   "api_id": "qwen3.8-max",
+   "label": "Qwen3.8 Max",
+   "ctx_in": 1000000,
+   "ctx_out": 131072,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 2.0,
+    "output": 6.0,
+    "cached_input": 0.25
+   },
+   "quality": {
+    "planning": 4,
+    "prose": 5,
+    "json": 4,
+    "long_form": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "gemini-4-argon",
+   "api_id": "gemini-4-argon",
+   "label": "Gemini 4 Argon",
+   "ctx_in": 1048576,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 2.0,
+    "output": 10.0,
+    "cached_input": 0.1
+   },
+   "quality": {
+    "planning": 5,
+    "prose": 4,
+    "json": 5,
+    "long_form": 5
+   },
+   "deprecated": false
+  },
+  {
+   "id": "kimi-k3.1-pro",
+   "api_id": "kimi-k3.1-pro",
+   "label": "Kimi K3.1 Pro",
+   "ctx_in": 1048576,
+   "ctx_out": 1048576,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 2.0,
+    "output": 10.0,
+    "cached_input": 0.2
+   },
+   "quality": {
+    "planning": 5,
+    "prose": 4,
+    "json": 5,
+    "long_form": 5
+   },
+   "deprecated": false
+  },
+  {
+   "id": "kimi-k3",
+   "api_id": "kimi-k3",
+   "label": "Kimi K3",
+   "ctx_in": 1048576,
+   "ctx_out": 1048576,
+   "caps": [
+    "chat",
+    "long_form",
+    "tools",
+    "json",
+    "reasoning",
+    "vision"
+   ],
+   "price": {
+    "input": 3.0,
+    "output": 15.0,
+    "cached_input": 0.3
+   },
+   "quality": {
+    "planning": 5,
+    "prose": 4,
+    "json": 5,
+    "long_form": 5
+   },
+   "deprecated": false
+  }
+ ],
+ "quirks": {
+  "max_tokens_field": "max_tokens",
+  "stream_usage": true,
+  "json_mode": "native",
+  "no_temperature": true,
+  "headers": {
+   "x-opencode-session": "snevol-go"
+  },
+  "reasoning_effort": "low"
+ },
+ "enabled": true,
+ "notes": "OpenCode Go 订阅网关（$10/月起）。base_url 必须是 /inference/go/v1 —— /inference/openai/v1 走的是按量 credits，Go 额度不覆盖，会直接 402。网关强制要求 x-opencode-session 头（缺了 400 MissingSessionID），这里用 quirks.headers 固定一个，会话级共享即可。免费模型（-free / beam-free 等）不需要余额，付费模型按 Go 月额度扣。gemini-4-argon 等上游有间歇 429，客户端需自带退避重试。模型清单由 scripts/gen_opencode_provider.py 从 /v1/models 生成，勿手改。"
+}

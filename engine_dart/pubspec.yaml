@@ -1,0 +1,12 @@
+name: snevol_engine
+description: Snevol 后端引擎（Dart 实现）。纯 Dart，不依赖 Flutter，可编到桌面与移动端。
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.12.0
+
+# 刻意保持零依赖：
+# 1) 这台机器的 Windows Flutter 构建没开「开发者模式」，加带原生代码的包会直接构建失败；
+# 2) 后端迟早要和界面跑在同一个进程里，依赖越少越好审。
+# 需要的两三个能力（sha1 / zip / gb18030）自己实现或由 tools/ 生成表。

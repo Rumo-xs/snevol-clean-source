@@ -1,0 +1,423 @@
+{
+  "id": "trae",
+  "label": "trae（直连）",
+  "protocol": "vendor",
+  "base_url": "",
+  "auth": {
+    "type": "none"
+  },
+  "models": [
+    {
+      "id": "trae/DeepSeek-V4-Flash-Official",
+      "api_id": "DeepSeek-V4-Flash-Official",
+      "label": "DeepSeek V4 Flash Official",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/DeepSeek-V4-Pro",
+      "api_id": "DeepSeek-V4-Pro",
+      "label": "DeepSeek V4 Pro",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/DeepSeek-V4-Flash",
+      "api_id": "DeepSeek-V4-Flash",
+      "label": "DeepSeek V4 Flash",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/Doubao-Seed-2.1-Pro",
+      "api_id": "Doubao-Seed-2.1-Pro",
+      "label": "Doubao Seed 2.1 Pro",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/Doubao-Seed-2.1-Turbo",
+      "api_id": "Doubao-Seed-2.1-Turbo",
+      "label": "Doubao Seed 2.1 Turbo",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/Doubao-Seed-2.0-Code",
+      "api_id": "Doubao-Seed-2.0-Code",
+      "label": "Doubao Seed 2.0 Code",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/seed-code-pro-0430",
+      "api_id": "seed-code-pro-0430",
+      "label": "Seed Code Pro 0430",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/glm-5.2",
+      "api_id": "glm-5.2",
+      "label": "GLM-5.2",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/glm-5-turbo",
+      "api_id": "glm-5-turbo",
+      "label": "GLM-5 Turbo",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/glm-5",
+      "api_id": "glm-5",
+      "label": "GLM-5",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/kimi-k3",
+      "api_id": "kimi-k3",
+      "label": "Kimi K3",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/kimi-k2.7-code",
+      "api_id": "kimi-k2.7-code",
+      "label": "Kimi K2.7 Code",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/kimi-k2.6",
+      "api_id": "kimi-k2.6",
+      "label": "Kimi K2.6",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/minimax-m3",
+      "api_id": "minimax-m3",
+      "label": "MiniMax M3",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/qwen-3.7-plus",
+      "api_id": "qwen-3.7-plus",
+      "label": "Qwen 3.7 Plus",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/sagitta",
+      "api_id": "sagitta",
+      "label": "Sagitta",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    },
+    {
+      "id": "trae/aquila",
+      "api_id": "aquila",
+      "label": "Aquila",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 3,
+        "prose": 3,
+        "json": 4,
+        "planning": 3
+      }
+    }
+  ],
+  "quirks": {
+    "vendor": "trae"
+  },
+  "notes": "由厂商直连侧载生成：凭据读自 JetHub 落盘的 credentials.yaml，请求直接发厂商、不经 JetHub 网关。重启覆盖，不要手改。关掉：SNEVOL_VENDOR_DIRECT=0。"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "openai",
+  "label": "OpenAI",
+  "protocol": "openai",
+  "base_url": "https://api.openai.com/v1",
+  "auth": { "type": "bearer", "key_ref": "OPENAI_API_KEY" },
+  "models": [
+    {
+      "id": "gpt-5",
+      "label": "GPT-5",
+      "ctx_in": 400000,
+      "ctx_out": 128000,
+      "caps": ["chat", "long_form", "json", "tools", "planning", "reasoning"],
+      "price": { "input": 1.25, "output": 10.0, "cached_input": 0.125 },
+      "quality": { "planning": 5, "prose": 5, "json": 5, "long_form": 5 }
+    },
+    {
+      "id": "gpt-5-mini",
+      "label": "GPT-5 mini",
+      "ctx_in": 400000,
+      "ctx_out": 128000,
+      "caps": ["chat", "long_form", "json", "tools"],
+      "price": { "input": 0.25, "output": 2.0, "cached_input": 0.025 },
+      "quality": { "planning": 3, "prose": 4, "json": 4, "long_form": 4 }
+    }
+  ],
+  "quirks": {
+    "max_tokens_field": "max_completion_tokens",
+    "stream_usage": true,
+    "json_mode": "native"
+  },
+  "notes": "新系列必须用 max_completion_tokens，用 quirks 收敛，不写代码分支。价格为参考值。"
+}

@@ -1,0 +1,48 @@
+name: snevol
+description: "<NICKNAME>·故事 —— 写长篇小说的工作台"
+publish_to: 'none'
+version: 0.3.9+20
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 进程内引擎：纯 Dart、零第三方依赖，不会触发「插件要开开发者模式」那条红线。
+  snevol_engine:
+    path: ../engine_dart
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # 真机 UI 测试：跑在真实 App 进程里，用 Flutter 自己的手势系统点控件。
+  # 桌面端 OS 级输入注入不一定可用（UIPI / 会话隔离），这条路才稳。
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 桌宠素材：10 个表情帧，420×900 带 alpha。
+  # 由 3d/pet_lab/build_frames.py 从整图切出、按脚底基线对齐后导出。
+  assets:
+    - assets/pet/
+    # 示例书《退潮》：手机端首次打开是空书库，给一个"能真读"的样本
+    # 比画一张空状态插图有用 —— 点一下就知道这个 App 是干什么的。
+    # 厂商声明（8 家直连厂商）。手机上没地方放大模型清单，
+    # 但"有哪些模型可选"必须能显示出来，否则设置页是空的。
+    - assets/providers/
+    # 提示词出厂默认值。首次启动会释放到可写目录（<home>/prompts/zh），
+    # 之后改那边就生效 —— 不让它们只活在代码/安装包里。
+    - assets/prompts/zh/
+
+  # 毛笔楷书（马善政，SIL OFL 1.1，随包分发）。见 assets/fonts/OFL.txt。
+  # 系统里不一定装了行楷/隶书，靠 fallback 挑字体在本机实测退成了黑体，
+  # 所以把字体内嵌，保证"水墨"在任何机器上都成立。
+  fonts:
+    - family: MaShanZheng
+      fonts:
+        - asset: assets/fonts/MaShanZheng-Regular.ttf

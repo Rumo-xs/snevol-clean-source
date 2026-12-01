@@ -1,0 +1,61 @@
+# ---- Flutter / Dart ----
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/build/
+# 提示词在构建期从 engine_dart/prompts/zh 同步过来，不进版本库 ——
+# 唯一真相源只有 engine_dart/prompts/zh 一份。
+app/assets/prompts/
+app/windows/flutter/ephemeral/
+**/*.g.dart
+**/*.freezed.dart
+
+# ---- Python ----
+engine/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+engine/build/
+engine/dist/
+
+# ---- 运行时产物（可重建，不入库）----
+.runtime/
+data/
+*.db
+*.db-journal
+*.log
+var/
+outputs/
+
+# ---- 作品库（用户数据：一本书一个目录，不入库）----
+# 需要备份时单独拷 project/ 或让它进私有仓库，别混在代码历史里。
+# 必须锚定根目录：写 `project/` 会把 engine/snevol/project/ 一起忽略掉，
+# 于是那个包里的**新文件**永远进不了库（老文件已跟踪，看起来一切正常）。
+/project/
+
+# ---- 3D 素材源与渲染中间件（约 347MB，可由 3d/pet_lab 重建）----
+# 打包只需要 app/assets/pet（切好的 10 帧），原图与中间渲染留在本地。
+3d/
+
+# ---- Agent 下载的临时文件 ----
+.workbuddy/dl/
+
+# ---- 本地密钥与配置 ----
+engine/config/*.local.json
+**/secrets.json
+
+# ---- 侧载的 JetHub 宿主（91MB SEA 产物 + 构建中间件，不入库）----
+# data/ 已被上面的通用规则覆盖（里面是凭据池，绝不能进仓库）
+jethub/*.exe
+jethub/build/
+jethub/dist/
+jethub/node_modules/
+jethub/.verify/
+
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+desktop.ini

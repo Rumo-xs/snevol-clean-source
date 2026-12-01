@@ -1,0 +1,34 @@
+{
+  "id": "openrouter",
+  "label": "OpenRouter（聚合）",
+  "protocol": "openai",
+  "base_url": "https://openrouter.ai/api/v1",
+  "auth": { "type": "bearer", "key_ref": "OPENROUTER_API_KEY" },
+  "models": [
+    {
+      "id": "anthropic/claude-sonnet-4.5",
+      "label": "Claude Sonnet 4.5（OR）",
+      "ctx_in": 200000,
+      "ctx_out": 64000,
+      "caps": ["chat", "long_form", "json", "tools", "planning", "reasoning"],
+      "price": { "input": 3.0, "output": 15.0, "cached_input": 0.3 },
+      "quality": { "planning": 5, "prose": 5, "json": 5, "long_form": 5 }
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3.1",
+      "label": "DeepSeek V3.1（OR）",
+      "ctx_in": 163840,
+      "ctx_out": 8192,
+      "caps": ["chat", "long_form", "json"],
+      "price": { "input": 0.25, "output": 0.95, "cached_input": 0.025 },
+      "quality": { "planning": 4, "prose": 4, "json": 4, "long_form": 4 }
+    }
+  ],
+  "quirks": {
+    "max_tokens_field": "max_tokens",
+    "stream_usage": true,
+    "json_mode": "native",
+    "extra_body": [{ "provider": { "allow_fallbacks": true } }]
+  },
+  "notes": "模型 id 带厂商前缀。extra_body 让 OpenRouter 侧自动容灾。"
+}

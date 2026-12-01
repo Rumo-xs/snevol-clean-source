@@ -1,0 +1,29 @@
+{
+  "id": "google",
+  "label": "Google Gemini",
+  "protocol": "gemini",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta",
+  "auth": { "type": "bearer", "key_ref": "GEMINI_API_KEY" },
+  "models": [
+    {
+      "id": "gemini-2.5-pro",
+      "label": "Gemini 2.5 Pro",
+      "ctx_in": 1048576,
+      "ctx_out": 65536,
+      "caps": ["chat", "long_form", "json", "tools", "planning", "reasoning"],
+      "price": { "input": 1.25, "output": 10.0, "cached_input": 0.31 },
+      "quality": { "planning": 4, "prose": 4, "json": 4, "long_form": 4 }
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "label": "Gemini 2.5 Flash",
+      "ctx_in": 1048576,
+      "ctx_out": 65536,
+      "caps": ["chat", "long_form", "json", "tools"],
+      "price": { "input": 0.3, "output": 2.5, "cached_input": 0.075 },
+      "quality": { "planning": 3, "prose": 3, "json": 4, "long_form": 4 }
+    }
+  ],
+  "quirks": { "stream_usage": true, "json_mode": "native" },
+  "notes": "超长上下文，适合一次读完整卷做全局规划。价格为参考值。"
+}

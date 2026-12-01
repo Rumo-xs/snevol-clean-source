@@ -1,0 +1,29 @@
+{
+  "id": "moonshot",
+  "label": "Moonshot Kimi",
+  "protocol": "openai",
+  "base_url": "https://api.moonshot.cn/v1",
+  "auth": { "type": "bearer", "key_ref": "MOONSHOT_API_KEY" },
+  "models": [
+    {
+      "id": "kimi-k3",
+      "label": "Kimi K3",
+      "ctx_in": 262144,
+      "ctx_out": 32768,
+      "caps": ["chat", "long_form", "json", "tools", "planning", "reasoning"],
+      "price": { "input": 0.6, "output": 2.5, "cached_input": 0.15 },
+      "quality": { "planning": 5, "prose": 4, "json": 4, "long_form": 5 }
+    },
+    {
+      "id": "kimi-k2-0905-preview",
+      "label": "Kimi K2 (0905)",
+      "ctx_in": 262144,
+      "ctx_out": 16384,
+      "caps": ["chat", "long_form", "json", "tools"],
+      "price": { "input": 0.6, "output": 2.5, "cached_input": 0.15 },
+      "quality": { "planning": 4, "prose": 4, "json": 4, "long_form": 5 }
+    }
+  ],
+  "quirks": { "max_tokens_field": "max_tokens", "stream_usage": true, "json_mode": "native" },
+  "notes": "价格为参考值，以官网为准。长上下文对整章续写有利。"
+}

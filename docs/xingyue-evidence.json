@@ -1,0 +1,934 @@
+{
+ "source": "xingyuexiezuo.com /api/v1/init (AES-128-CBC decrypted)",
+ "fetched": "2026-11-18",
+ "default_models": {
+  "model": "思考者-3.8",
+  "script_model": "思考者-3.8",
+  "generator_model": "思考者-3.8",
+  "explode_model": "思考者-3.8",
+  "ask_model": "思考者-3.8",
+  "continue_model": "思考者-3.8",
+  "generator_chapter_summary_model": "思考者-3.8",
+  "generator_chapter_title_model": "思考者-3.8"
+ },
+ "models": [
+  {
+   "model": "智慧版-6.2A",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "更擅长专业文档、结构化长文、复杂叙事和风格精准控制，逻辑严谨、层次清晰，能较好还原特定文风与格式要求。适合从草稿到终稿的完整流程，尤其在需要反复打磨的专业或商业文本场景中表现更可靠。"
+  },
+  {
+   "model": "智慧版-6.2S",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "该模型语言自然流畅、表达清晰，风格稳定，适合日常写作、文案和多轮协作修改，修改反馈响应快、少废话。效率高，长文一致性、连贯性和可读性均优于上代，可减少重复和跑题。"
+  },
+  {
+   "model": "智慧版-6.1S",
+   "max_length": 272000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "该模型能同时装下大纲、人物卡与多章前文，长篇不易忘设定。情节因果清楚，动作场面空间交代明白，冲突层层加压，对话有角色辨识度。文笔干净、节奏稳，跟指令和范文贴得紧；事实准确率高，世界观与细节更少穿帮。适合悬疑、冒险、爽文等情节驱动型作品的整章"
+  },
+  {
+   "model": "智慧版-6S",
+   "max_length": 272000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "写小说强在结构和情节：大纲、章节节拍、人物弧和因果链都稳，不容易写着跑偏，悬疑、动作、冒险这类靠情节推进的类型更对口。能同时装下人设、世界观和已写章节，跨章不容易忘设定；文风更干净、少套话、少废话。"
+  },
+  {
+   "model": "智慧版-6.1T",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "模型能力更强，速度更快！该模型是兼顾自然文笔、长文本一致性、逻辑推理与性价比的实用写作模型，尤其适合日常创作与推理类剧本的高效产出。其被定位为“清晰、自然写作”的高效模型，能处理跨多章节的角色与情节设定，有效维持人物性格、伏笔与逻辑的一致性"
+  },
+  {
+   "model": "智慧版",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "该模型于 7.10日更新"
+  },
+  {
+   "model": "智慧版-6A",
+   "max_length": 272000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "更懂作者意图，能稳定抓住风格、节奏和人物声音，句子干净利落，少有套话和“AI腔”。多步骤工作流出色，从立意、大纲、分章起草到全书统稿、润色可以一气呵成，结构更严谨，伏笔更容易收束。幻觉明显更少，长篇连贯性和专业表达都更强，是目前写长篇故事、"
+  },
+  {
+   "model": "智慧版-5.6",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "最新的智慧版5.6模型"
+  },
+  {
+   "model": "智慧版-5.6t",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "最新的智慧版5.6T模型，速度快，识别准确率高，比5.5更强，能力更加均衡。"
+  },
+  {
+   "model": "智慧版(官方)",
+   "max_length": 272000,
+   "multiplier": 3.5,
+   "is_official": 1,
+   "category": "smart",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "官方渠道，旗舰模型，其百万级上下文可同时容纳大纲、人设与大段前文，减少后半部忘设定的问题；擅长情节因果、冲突升级、动作场面与跨章伏笔，适合网文、悬疑等强情节类型。"
+  },
+  {
+   "model": "细腻版-O5.5",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "delicate",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "该模型的写作可以强调表达清晰、重点前置，减少套话和非常规句式，并能遵循用户指定的文风与规则。可用于文稿起草、内容改写、专业文案以及长对话共创，也能处理人物、氛围、潜台词和对话呈现等文学性写作任务。"
+  },
+  {
+   "model": "细腻版-O5",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "delicate",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "最新发布的细腻版本"
+  },
+  {
+   "model": "细腻版",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "delicate",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "指令遵循能力强，特别听话，自己发挥少，成文质量好"
+  },
+  {
+   "model": "细腻版-O5.5(官方)",
+   "max_length": 200000,
+   "multiplier": 3.5,
+   "is_official": 1,
+   "category": "delicate",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "该模型为官方API，写作可以强调表达清晰、重点前置，减少套话和非常规句式，并能遵循用户指定的文风与规则。可用于文稿起草、内容改写、专业文案以及长对话共创，也能处理人物、氛围、潜台词和对话呈现等文学性写作任务。"
+  },
+  {
+   "model": "细腻版(官方)",
+   "max_length": 200000,
+   "multiplier": 3.5,
+   "is_official": 1,
+   "category": "delicate",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "官方渠道，指令遵循能力强，成文质量高。官方渠道模型，字数消耗翻倍。"
+  },
+  {
+   "model": "灵光版-4.0(官方)",
+   "max_length": 160000,
+   "multiplier": 3.5,
+   "is_official": 1,
+   "category": "inspiration",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "新一代的旗舰模型，接入官方渠道，在长文档理解、网络安全和智能体能力上表现突出，综合智能指数领先。"
+  },
+  {
+   "model": "思考者",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "thinking",
+   "thinking_levels": [],
+   "desc": "速度快，擅长创意和起名，总结概要，拆书等功能"
+  },
+  {
+   "model": "灵光版-4.0",
+   "max_length": 160000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "inspiration",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "新一代的旗舰模型，在长文档理解、网络安全和智能体能力上表现突出，综合智能指数领先。\n该模型思考时间非常长，使用时根据实际情况调整思考等级。"
+  },
+  {
+   "model": "灵光版",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "inspiration",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "deep",
+    "auto"
+   ],
+   "desc": "全新能力者登场 它现在更强了！"
+  },
+  {
+   "model": "氛围版",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "atmosphere",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "网感好梗多文笔好，描写丰富，无AI味。成文质量好"
+  },
+  {
+   "model": "思考者-3.8",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "thinking",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "auto"
+   ],
+   "desc": "速度快，擅长创意和起名，总结概要，拆书等功能"
+  },
+  {
+   "model": "思考者-3.7",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "thinking",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "auto"
+   ],
+   "desc": "速度快，擅长创意和起名，总结概要，拆书等功能"
+  },
+  {
+   "model": "奇想版-4.0",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "qixiang",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "奇想的旗舰级推理模型，在深度文本推理与长篇小说创作上表现突出。能针对复杂情节、人物关系与逻辑链条进行更持久、更深入的多步推理，精准把握上下文关联与隐含线索。凭借强大的长解码能力，模型可一次性生成短篇小说或超长连贯文本，完美保持情节推进、人物"
+  },
+  {
+   "model": "奇想版-4.0H",
+   "max_length": 160000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "qixiang",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "强大的模型，速度更快，效果更好！指令遵循强，文风格式贴合精准；幻觉大幅减少，情节设定更连贯可靠；生成速度快，适合反复迭代！"
+  },
+  {
+   "model": "奇想版",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "qixiang",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "auto"
+   ],
+   "desc": "为你的想象力装上核动力引擎。它强大的创意功能，旨在瞬间引爆你的创作潜能。它能生成海啸般涌来的爆炸性脑洞；能设计出强悍的金手指；能将你松散的想法，整合为结构严谨、高潮迭起的完美大纲；"
+  },
+  {
+   "model": "奇想版-4.0(官方)",
+   "max_length": 200000,
+   "multiplier": 3.5,
+   "is_official": 1,
+   "category": "qixiang",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "奇想版-4.0官方渠道，包月包年等套餐消耗规则不生效，使用该模型只会消耗字数包，并且是双倍消耗字数"
+  },
+  {
+   "model": "奇想版(官方)",
+   "max_length": 200000,
+   "multiplier": 2,
+   "is_official": 1,
+   "category": "qixiang",
+   "thinking_levels": [
+    "auto"
+   ],
+   "desc": "奇想官方渠道，包月包年等套餐消耗规则不生效，使用该模型只会消耗字数包，并且是双倍消耗字数"
+  },
+  {
+   "model": "Qwen4-Max",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "qwen",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "Qwen4-Max 是目前写小说很能打的模型之一。专为中文理解与表达进行适配，在中文语境中远超其他模型，知识理解上更深入、世界感知更立体，能够把握更复杂的设定逻辑与情节脉络，为小说、剧本创作提供更扎实的世界观构建、人物塑造和叙事支持。"
+  },
+  {
+   "model": "Qwen-3.8max",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "qwen",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "Qwen 系列迄今为止能力最强的模型，具有到 2.4 万亿参数，在生成小说能力方面实现全面提升。它能以更高的可靠性完成复杂设定要求，产出可靠的交付成果。"
+  },
+  {
+   "model": "千问-3.8",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "qwen",
+   "thinking_levels": [],
+   "desc": "理解视频画面、声音和字幕，支持视频分析与中文剧本整理。"
+  },
+  {
+   "model": "deepseek-v3.2",
+   "max_length": 60000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "deepseek",
+   "thinking_levels": [],
+   "desc": "DeepSeek在9月30日发布的实验性模型：DeepSeek-V3.2-Exp"
+  },
+  {
+   "model": "牛来(GLM-5.3-Flash)",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "glm",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "热门的牛来模型，牛来真的很牛！GLM-5.3-Flash 是智谱 AI 推出的开源 MoE 大模型，是小说剧本创作的高质量工具。 可一次性载入完整世界观、人设与前文；可生成整章小说或单集剧本。 内置长文记忆稳定，擅长剧情逻辑推演、多线叙事与"
+  },
+  {
+   "model": "GLM-5.2",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "glm",
+   "thinking_levels": [
+    "disabled",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "GLM-5.2 是智谱最新的旗舰模型吗，稳居国产模型首位。在编程、推理、搜索、写作、智能体应用等核心能力均有提升。"
+  },
+  {
+   "model": "deepseek-v4.1-flash",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "deepseek",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "最新的deepseek-v4.1系列模型，据说比pro还强！"
+  },
+  {
+   "model": "deepseek-v4-pro",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "deepseek",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "‌DeepSeek-V4-Pro‌ 是深度求索（DeepSeek）于 ‌2026年8月13日‌正式发布的高性能旗舰版本‌。依托百万级长上下文，可记忆长篇小说的人设、世界观、时间线与伏笔，减少设定冲突、人物 OOC。可调思考档位，高思考适合悬"
+  },
+  {
+   "model": "Kimi-K3",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "kimi",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "Kimi K3 是 Kimi 迄今能力最强的旗舰模型，基于 KDA 混合线性注意力机制和注意力残差技术构建，面向知识工作和推理等前沿智能场景而设计。具有长上下文下的深度理解与连贯推理、多文本的交叉验证与综合理解能力，能够对关联内容进行深度思"
+  },
+  {
+   "model": "deepseek-v4-flash",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "deepseek",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "最新的deepseek-v4系列模型，特别适合写短篇小说。"
+  },
+  {
+   "model": "deepseek-r1",
+   "max_length": 30000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "deepseek",
+   "thinking_levels": [
+    "disabled",
+    "auto"
+   ],
+   "desc": "性能对标 OpenAI o1 正式版"
+  },
+  {
+   "model": "豆包",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "doubao",
+   "thinking_levels": [],
+   "desc": "豆包最新模型，效果很好"
+  },
+  {
+   "model": "豆包-2.0",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "doubao",
+   "thinking_levels": [],
+   "desc": "你的专属好搭子！"
+  },
+  {
+   "model": "Kimi-K3.1-Pro(官方)",
+   "max_length": 600000,
+   "multiplier": 2.5,
+   "is_official": 1,
+   "category": "kimi",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "Kimi K3.1 Pro 在文本创作上的优势，主要在于长篇幅理解与复杂内容组织。极长的上下文可一次容纳长篇草稿、人物设定和世界观资料，便于持续核对人物关系、时间线与伏笔，减少前后矛盾。增强的推理与长程任务能力，有助于搭建故事主线、安排章节"
+  },
+  {
+   "model": "Kimi-K3(官方)",
+   "max_length": 200000,
+   "multiplier": 2.5,
+   "is_official": 1,
+   "category": "kimi",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "deep",
+    "ultimate",
+    "auto"
+   ],
+   "desc": "Kimi K3 官方版本，是 Kimi 迄今能力最强的旗舰模型，基于 KDA 混合线性注意力机制和注意力残差技术构建，面向知识工作和推理等前沿智能场景而设计。具有长上下文下的深度理解与连贯推理、多文本的交叉验证与综合理解能力，能够对关联内容"
+  },
+  {
+   "model": "细腻版（旧版）",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "others",
+   "thinking_levels": [],
+   "desc": "指令遵循能力强，特别听话，自己发挥少，成文质量好"
+  },
+  {
+   "model": "氛围版（0325）",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "others",
+   "thinking_levels": [],
+   "desc": "网感好梗多文笔好，描写丰富，无AI味。成文质量好"
+  },
+  {
+   "model": "kimi-k2",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "others",
+   "thinking_levels": [],
+   "desc": "Kimi K2 能准确控制输出风格，无论是用初中生语气改写科研文本，还是模仿苹果广告文案，都能同时保留原意与表达风格，体现较强的语境保持和表达迁移能力。"
+  },
+  {
+   "model": "思考者（旧版）",
+   "max_length": 200000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "others",
+   "thinking_levels": [],
+   "desc": "旧版本的思考者模型"
+  },
+  {
+   "model": "细腻版-5",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "others",
+   "thinking_levels": [],
+   "desc": "无"
+  },
+  {
+   "model": "qwen3.7-flash",
+   "max_length": 0,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "main",
+   "thinking_levels": [],
+   "desc": "仅用于服务端防扒、内容审核和任务完整性检测。"
+  },
+  {
+   "model": "gpt-6-luna",
+   "max_length": 0,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "main",
+   "thinking_levels": [],
+   "desc": "仅用于服务端防扒、内容审核和任务完整性检测；DataEyes Luna low。"
+  },
+  {
+   "model": "豆包-2.1",
+   "max_length": 100000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "doubao",
+   "thinking_levels": [
+    "disabled",
+    "fast",
+    "balanced",
+    "deep",
+    "auto"
+   ],
+   "desc": "Doubao-Seed-2.1 是字节跳动最新一代旗舰大模型，也是当前中文内容创作领域最具竞争力的国产大模型之一。凭借卓越的中文理解能力、强大的知识整合能力和优秀的长文本生成能力，其能够持续输出逻辑严谨、结构清晰、表达流畅的高质量内容。  "
+  },
+  {
+   "model": "doubao-seed-2-1-lite-260915",
+   "max_length": 0,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "main",
+   "thinking_levels": [],
+   "desc": "火山方舟豆包 2.1 Lite，第一轮内容审核专用。"
+  },
+  {
+   "model": "DALL_E",
+   "max_length": 150000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "image",
+   "thinking_levels": [],
+   "desc": "适合脑洞金手指大纲，短篇导语等创意功能"
+  },
+  {
+   "model": "豆包 Pro＋ASR",
+   "max_length": 16000,
+   "multiplier": 1,
+   "is_official": 1,
+   "category": "main",
+   "thinking_levels": [],
+   "desc": "独立语音转写结合豆包Pro视频理解，转写包含在同一任务价格内"
+  },
+  {
+   "model": "豆包-2.1（视频）",
+   "max_length": 16000,
+   "multiplier": 1,
+   "is_official": 0,
+   "category": "main",
+   "thinking_levels": [],
+   "desc": "豆包Lite原生理解视频画面与声音，按视频时长计费"
+  }
+ ],
+ "params": {
+  "expand_text_length": "2500",
+  "white_plot_max_length": "5000",
+  "continue_plot_max_length": "5000",
+  "explode_chapter_max_length": "120000",
+  "explode_book_max_length": "120000",
+  "EXTRA_INPUT_RATIO": "4",
+  "MAX_WORKFLOW_STEPS": "50",
+  "default_temperature": "{\"deepseek-v3.2\":1,\"思考者\":1,\"灵光版\":1}",
+  "thinking_budget_limits": "{\"GLM-5.2\":{\"max\":5,\"min\":1,\"step\":2,\"default\":-1},\"Kimi-K3\":{\"max\":2,\"min\":0,\"step\":1,\"default\":0},\"Kimi-K3(官方)\":{\"max\":2,\"min\":0,\"step\":1,\"default\":0},\"奇想版\":{\"max\":32768,\"min\":128,\"step\":1,\"default\":32768},\"智慧版\":{\"max\":5,\"min\":3,\"step\":1,\"default\":-1},\"氛围版\":{\"max\":32768,\"min\":128,\"step\":1,\"default\":32768},\"灵光版\":{\"max\":32768,\"min\":128,\"step\":1,\"default\":32768},\"细腻版\":{\"max\":1025,\"min\":0,\"step\":1025},\"豆包-2.1\":{\"max\":3,\"min\":0,\"step\":1,\"default\":2},\"Qwen-3.8max\":{\"max\":32768,\"min\":4096,\"step\":4096,\"default\":16384},\"智慧版-6A\":{\"max\":4,\"min\":1,\"step\":1,\"default\":-1},\"智慧版-5.6\":{\"max\":5,\"min\":3,\"step\":1,\"default\":-1},\"智慧版-6S\":{\"max\":5,\"min\":3,\"step\":1,\"default\":-1},\"智慧版-5.6t\":{\"max\":5,\"min\":3,\"step\":1,\"default\":-1},\"deepseek-v4-pro\":{\"max\":5,\"min\":4,\"step\":1,\"default\":-1},\"deepseek-v4-flash\":{\"max\":5,\"min\":4,\"step\":1,\"default\":-1},\"智慧版(官方)\":{\"max\":5,\"min\":3,\"step\":1,\"default\":-1},\"细腻版(新版)\":{\"max\":10000,\"min\":0,\"step\":2000},\"牛来(GLM-5.3-Flash)\":{\"max\":5,\"min\":1,\"step\":2,\"default\":-1},\"细腻版-O5.5\": {\"min\": 1024, \"max\": 32768, \"step\": 1024,\"default\":-1}}",
+  "expert_tips": [
+   {
+    "id": 16,
+    "content": "推荐使用（💌【凌沫自用】针对剧情内容进行冲突升级叠加，自用款）提示词，出正文之后可直发，也可根据需要进行追问修改调整；接着使用（💌【凌沫自用】原稿润色，不乱加内容，不扩写。）进行全文润色，让正文更加流畅自然，更像人写的。",
+    "author": "提示词签约创作者凌沫",
+    "types": [
+     4
+    ],
+    "link_text": null,
+    "link_url": null,
+    "residence": 5000
+   },
+   {
+    "id": 18,
+    "content": "可以使用（【故事】番茄爆款续写双版融合）提示词，用不同模型生成两次，对两边正文进行融合生成，保留亮点，丰富细节，提效提质",
+    "author": "都市高武新书榜一·故事",
+    "types": [
+     4
+    ],
+    "link_text": null,
+    "link_url": null,
+    "residence": 10000
+   },
+   {
+    "id": 32,
+    "content": "角色卡除了生成角色图片之外，还可以生成剧情插图，可以使用星月币生成",
+    "author": "猛龙过江",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 5000
+   },
+   {
+    "id": 26,
+    "content": "星月论坛签到可以领取每日免费字数",
+    "author": "星月官方",
+    "types": [],
+    "link_text": "去领取字数",
+    "link_url": "https://xingyuexiezuo.com/#/forum",
+    "residence": 6000
+   },
+   {
+    "id": 15,
+    "content": "长篇剧情崩塌，不用怕，可以试试米丢老师的长篇剧情崩塌救星，进行全局总结后再进行下文的推进",
+    "author": "签约提示词创作者米丢",
+    "types": [],
+    "link_text": "查看教程",
+    "link_url": "https://vxyc9sqlecq.feishu.cn/wiki/ABmnwzmoLiqBT0khf0FcTUudnQc",
+    "residence": 4000
+   },
+   {
+    "id": 22,
+    "content": "篇幅太长，关联字数不够的时候可以生成卷钢，新人可以多用不同的提示词进行审稿，温度最好不超过1，重点关注审稿说的缺点",
+    "author": "未明",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 2000
+   },
+   {
+    "id": 11,
+    "content": "如果不明白节奏问题，可以通过拆解对标书的章纲，与各种大纲生成提示词做对比，以此提高自身对节奏的认知",
+    "author": "FurukawaYui",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 5000
+   },
+   {
+    "id": 23,
+    "content": "模型并不是每次都很稳定，所以台词也往往并不一定尽如人意，这一点如果你人设卡里有约束语言习惯和例句会更好。台词是剧本的灵魂，值得费精力去好好打磨。",
+    "author": "羊文学",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 5000
+   },
+   {
+    "id": 5,
+    "content": "可使用角色卡来防止角色脱离人设",
+    "author": "星月官方",
+    "types": null,
+    "link_text": "",
+    "link_url": "",
+    "residence": 4100
+   },
+   {
+    "id": 6,
+    "content": "如果没有合适的提示词，可以点击【课程】模块，定制提示词。",
+    "author": "星月官方",
+    "types": null,
+    "link_text": "",
+    "link_url": "",
+    "residence": 4100
+   },
+   {
+    "id": 12,
+    "content": "短篇生成流程：扩写润色：（老菠萝原创长句)，生成后选择喜欢的导语放入（老菠萝短篇一键成文)生成正文，最后可在拆书模块中选择：（老菠萝火爆短篇编辑)进行在线审稿",
+    "author": "签约提示词作者老菠萝",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 5000
+   },
+   {
+    "id": 13,
+    "content": "细腻版成文质量高但对话死板没有感情，可以将剧情放在奇想版再出一遍对话感情会更充沛",
+    "author": "星月大神abc",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 4100
+   },
+   {
+    "id": 27,
+    "content": "1.然后进行追问，追问可关联任何章节，再对章节进行对应提问，这样可以关联很长内容问任何问题   \r\n2.生成大纲的时候可以分别用多个不同的模型分别生成一版，然后把几个版本的大纲放到一起，让大模型自动分析哪个版本的剧情张力最强，将剧情张力最强的内容整合到一起",
+    "author": "镜子",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 4100
+   },
+   {
+    "id": 28,
+    "content": "简介是承接书名点击、引导读者进入正文的核心钩子，所以简介不是剧情梗概，而是留悬念、勾兴趣的广告文案，这也是新人最容易搞反的核心认知",
+    "author": "王大明",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 4100
+   },
+   {
+    "id": 30,
+    "content": "我个人习惯是给细纲，同一个细纲，同一个提示词，用奇想和细腻分生成两个版本，然后再人工融合一下，选择表述比较好的片段留下",
+    "author": "闲敲云子",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 4100
+   },
+   {
+    "id": 25,
+    "content": "我的技巧就是多开几个网文 多用几个模型 抽奖。\r\n比如说我给一段细纲，会用两个不同的提示词，不同的模型（细腻，灵光）\r\n择优选择，有部分不满意的会看其他版本这里是不是写的好，如果都不好就手动改，也可以局部追问。",
+    "author": "鲸落",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 5000
+   },
+   {
+    "id": 29,
+    "content": "1、新人的话首先就要搞好一个脑洞，再之后完善脑洞，再去生成个满意的世界观，再补全世界观，开写要么就用黄金三章，不满意的也可以用细纲直接正文生成或者续写  \r\n2、细纲流，自己想好剧情就放进续写或者正文，没灵感就用细纲生成跑一些，然后复制自己感兴趣的，再推进",
+    "author": "星月大神青叶",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 5000
+   },
+   {
+    "id": 24,
+    "content": "自己写细纲，然后以灵光和智慧出两个版本的正文，最后以故事的AB融合提示词进行两个版本融合",
+    "author": "月上",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 5000
+   },
+   {
+    "id": 4,
+    "content": "思考者生成速度快，适合拆书和脑洞创意生成，章节起名，批量概要等功能",
+    "author": "星月官方",
+    "types": [],
+    "link_text": null,
+    "link_url": null,
+    "residence": 4100
+   }
+  ],
+  "ai_waiting_tips": "[\"奇想版支持设置思考预算，设置的越大思考的时间越长，选择模型界面可以设置\",\"新增【剧本】模块，支持【小说一键转剧本】【剧本医生】和一些优秀的剧本工作流\",\"新增概要总览界面，进入编辑概要的界面，有一个总览按钮 可以总览概要和修改\",\"提示：思考者适合拆书（消耗低）和脑洞创意生成\",\"提示：可使用角色卡来防止角色脱离人设\",\"提示：如果没有合适的提示词，可以点击【课程】模块，定制提示词。\",\"参加提示词大赛可获得现金和字数包奖励\",\"新增至尊会员：最大关联4万字，包年可享每日3万字免费拆书，国庆特惠别错过！\"]",
+  "default_style": "耳根",
+  "styles": "[\"辰东\",\"猫腻\",\"耳根\",\"金庸\",\"古代言情\",\"幽默搞笑\",\"放大矛盾和冲突，突出人物性格\",\"完全参考之前的章节内容的风格\"]"
+ }
+}

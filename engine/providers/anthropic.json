@@ -1,0 +1,29 @@
+{
+  "id": "anthropic",
+  "label": "Anthropic Claude",
+  "protocol": "anthropic",
+  "base_url": "https://api.anthropic.com/v1",
+  "auth": { "type": "header", "header": "x-api-key", "prefix": "", "key_ref": "ANTHROPIC_API_KEY" },
+  "models": [
+    {
+      "id": "claude-sonnet-4-5",
+      "label": "Claude Sonnet 4.5",
+      "ctx_in": 200000,
+      "ctx_out": 64000,
+      "caps": ["chat", "long_form", "json", "tools", "planning", "reasoning"],
+      "price": { "input": 3.0, "output": 15.0, "cached_input": 0.3 },
+      "quality": { "planning": 5, "prose": 5, "json": 5, "long_form": 5 }
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "label": "Claude Haiku 4.5",
+      "ctx_in": 200000,
+      "ctx_out": 32000,
+      "caps": ["chat", "long_form", "json", "tools"],
+      "price": { "input": 1.0, "output": 5.0, "cached_input": 0.1 },
+      "quality": { "planning": 3, "prose": 4, "json": 4, "long_form": 4 }
+    }
+  ],
+  "quirks": { "max_tokens_field": "max_tokens" },
+  "notes": "价格为参考值，以官网为准。"
+}

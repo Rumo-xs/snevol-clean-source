@@ -1,0 +1,425 @@
+{
+  "id": "volcengine",
+  "label": "火山方舟 (Agent Plan)",
+  "protocol": "ark",
+  "base_url": "https://ark.cn-beijing.volces.com/api/plan/v3",
+  "auth": {
+    "type": "bearer",
+    "key_ref": "ARK_API_KEY"
+  },
+  "models": [
+    {
+      "id": "doubao-seed-2.1-pro",
+      "label": "Doubao Seed 2.1 Pro",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 262144,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "planning",
+        "reasoning",
+        "vision"
+      ],
+      "quality": {
+        "planning": 5,
+        "prose": 5,
+        "json": 4,
+        "long_form": 5
+      }
+    },
+    {
+      "id": "doubao-seed-2.1-lite",
+      "label": "Doubao Seed 2.1 Lite",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 262144,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "vision"
+      ],
+      "quality": {
+        "planning": 3,
+        "prose": 4,
+        "json": 3,
+        "long_form": 4
+      }
+    },
+    {
+      "id": "doubao-seed-2.0-mini",
+      "label": "Doubao Seed 2.0 Mini",
+      "kind": "text",
+      "ctx_in": 262144,
+      "ctx_out": 131072,
+      "caps": [
+        "chat",
+        "json",
+        "tools"
+      ],
+      "quality": {
+        "planning": 2,
+        "prose": 3,
+        "json": 3,
+        "long_form": 2
+      }
+    },
+    {
+      "id": "doubao-seed-evolving",
+      "label": "Doubao Seed Evolving",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 262144,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "planning",
+        "reasoning",
+        "vision"
+      ],
+      "quality": {
+        "planning": 5,
+        "prose": 4,
+        "json": 5,
+        "long_form": 4
+      }
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "label": "DeepSeek V4 Pro",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 393216,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "planning",
+        "reasoning"
+      ],
+      "quality": {
+        "planning": 5,
+        "prose": 5,
+        "json": 4,
+        "long_form": 5
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "label": "DeepSeek V4.1 Flash",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 393216,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning",
+        "vision"
+      ],
+      "quality": {
+        "planning": 4,
+        "prose": 5,
+        "json": 4,
+        "long_form": 5
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-economy",
+      "label": "DeepSeek V4.1 Flash 经济版",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 393216,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "vision"
+      ],
+      "quality": {
+        "planning": 4,
+        "prose": 5,
+        "json": 4,
+        "long_form": 5
+      }
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "label": "DeepSeek V4 Flash",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 393216,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "quality": {
+        "planning": 3,
+        "prose": 4,
+        "json": 4,
+        "long_form": 4
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "label": "Kimi K3.1 Pro",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 1048576,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "planning",
+        "vision"
+      ],
+      "quality": {
+        "planning": 4,
+        "prose": 5,
+        "json": 4,
+        "long_form": 5
+      }
+    },
+    {
+      "id": "kimi-k2.8-preview",
+      "label": "Kimi K2.8 Preview",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 1048576,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools"
+      ],
+      "quality": {
+        "planning": 4,
+        "prose": 5,
+        "json": 3,
+        "long_form": 5
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "label": "Kimi K3（即将下线）",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 131072,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "planning"
+      ],
+      "quality": {
+        "planning": 4,
+        "prose": 4,
+        "json": 3,
+        "long_form": 4
+      }
+    },
+    {
+      "id": "glm-5.3",
+      "label": "GLM 5.3",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 131072,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "quality": {
+        "planning": 4,
+        "prose": 4,
+        "json": 4,
+        "long_form": 4
+      }
+    },
+    {
+      "id": "glm-5.3-flash",
+      "label": "GLM 5.3 Flash",
+      "kind": "text",
+      "ctx_in": 1048576,
+      "ctx_out": 131072,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "vision"
+      ],
+      "quality": {
+        "planning": 3,
+        "prose": 4,
+        "json": 4,
+        "long_form": 4
+      }
+    },
+    {
+      "id": "doubao-seedream-5-0-pro",
+      "label": "Seedream 5.0 Pro（生图·精细）",
+      "kind": "image",
+      "ctx_in": 0,
+      "ctx_out": 0,
+      "caps": [
+        "image"
+      ],
+      "quirks": {
+        "sizes": [
+          "1K",
+          "1.5K",
+          "2K"
+        ],
+        "formats": [
+          "png",
+          "jpeg"
+        ]
+      }
+    },
+    {
+      "id": "doubao-seedream-5.0-flash",
+      "label": "Seedream 5.0 Flash（生图·快）",
+      "kind": "image",
+      "ctx_in": 0,
+      "ctx_out": 0,
+      "caps": [
+        "image"
+      ],
+      "quirks": {
+        "sizes": [
+          "1K",
+          "1.5K",
+          "2K"
+        ],
+        "formats": [
+          "png",
+          "jpeg"
+        ]
+      }
+    },
+    {
+      "id": "doubao-seedance-2.5",
+      "label": "Seedance 2.5（视频）",
+      "kind": "video",
+      "ctx_in": 0,
+      "ctx_out": 0,
+      "caps": [
+        "video"
+      ],
+      "quirks": {
+        "duration": "4-30s",
+        "ratio": [
+          "21:9",
+          "16:9",
+          "4:3",
+          "1:1",
+          "3:4",
+          "9:16",
+          "adaptive"
+        ]
+      }
+    },
+    {
+      "id": "doubao-seedance-2.0",
+      "label": "Seedance 2.0（视频）",
+      "kind": "video",
+      "ctx_in": 0,
+      "ctx_out": 0,
+      "caps": [
+        "video"
+      ],
+      "quirks": {
+        "duration": "4-15s",
+        "ratio": [
+          "21:9",
+          "16:9",
+          "4:3",
+          "1:1",
+          "3:4",
+          "9:16"
+        ]
+      }
+    },
+    {
+      "id": "doubao-seedance-2.0-fast",
+      "label": "Seedance 2.0 Fast（视频·快）",
+      "kind": "video",
+      "ctx_in": 0,
+      "ctx_out": 0,
+      "caps": [
+        "video"
+      ],
+      "quirks": {
+        "duration": "4-15s"
+      }
+    },
+    {
+      "id": "doubao-seedance-2.0-mini",
+      "label": "Seedance 2.0 Mini（视频·廉）",
+      "kind": "video",
+      "ctx_in": 0,
+      "ctx_out": 0,
+      "caps": [
+        "video"
+      ],
+      "quirks": {
+        "duration": "4-15s"
+      }
+    },
+    {
+      "id": "doubao-seed-tts-2.0",
+      "label": "Seed TTS 2.0（语音合成）",
+      "kind": "audio",
+      "ctx_in": 0,
+      "ctx_out": 0,
+      "caps": [
+        "tts"
+      ]
+    },
+    {
+      "id": "doubao-seed-asr-2.0",
+      "label": "Seed ASR 2.0（语音识别）",
+      "kind": "audio",
+      "ctx_in": 0,
+      "ctx_out": 0,
+      "caps": [
+        "asr"
+      ]
+    },
+    {
+      "id": "doubao-embedding-vision",
+      "label": "Embedding Vision（向量化）",
+      "kind": "embedding",
+      "ctx_in": 131072,
+      "ctx_out": 0,
+      "caps": [
+        "embedding",
+        "vision"
+      ]
+    }
+  ],
+  "quirks": {
+    "images_path": "/images/generations",
+    "videos_path": "/contents/generations/tasks",
+    "plan_base": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "postpaid_base": "https://ark.cn-beijing.volces.com/api/v3",
+    "auth_header": "Authorization"
+  },
+  "notes": "Agent Plan 套餐专用：base_url 带 /plan，配套餐专用 key，两者必须配套（后付费 key 打这里 401）。生图只有 Seedream 5.0 Pro / Flash —— **Seedream 5.5 尚未纳入本套餐**（实测三种写法均 404 UnsupportedModel），要用 5.5 请到「火山方舟 (后付费)」那家配一把后付费 key。model id 用无日期别名，与后付费的带日期版本不通用。"
+}

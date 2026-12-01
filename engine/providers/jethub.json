@@ -1,0 +1,17 @@
+{
+ "id": "jethub",
+ "label": "JetHub（内置）",
+ "protocol": "openai",
+ "base_url": "http://127.0.0.1:8399/v1",
+ "auth": {
+  "type": "bearer",
+  "key_ref": "JETHUB_API_KEY"
+ },
+ "models": [],
+ "quirks": {
+  "stream_usage": true,
+  "json_mode": "native",
+  "reasoning_effort": "low"
+ },
+ "notes": "本机 JetHub 宿主侧载进来的厂商，免密钥、免外网。models 留空是故意的：引擎启动时由 llm/jethub_sidecar.py 拉起宿主、拉取 /v1/models 全量目录，写到用户层 providers/jethub.json（重启覆盖，不要手改）。想关掉内置侧载：设 SNEVOL_JETHUB=0。"
+}

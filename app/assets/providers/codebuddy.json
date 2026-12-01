@@ -1,0 +1,390 @@
+{
+  "id": "codebuddy",
+  "label": "CodeBuddy（直连）",
+  "protocol": "vendor",
+  "base_url": "",
+  "auth": {
+    "type": "none"
+  },
+  "models": [
+    {
+      "id": "buddy/auto",
+      "api_id": "auto",
+      "label": "Auto",
+      "ctx_in": 256000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/hy4-preview",
+      "api_id": "hy4-preview",
+      "label": "Hy4 preview",
+      "ctx_in": 960000,
+      "ctx_out": 64000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/hy3",
+      "api_id": "hy3",
+      "label": "Hy3",
+      "ctx_in": 192000,
+      "ctx_out": 64000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/deepseek-v4.1-flash",
+      "api_id": "deepseek-v4.1-flash",
+      "label": "DeepSeek-V4.1-Flash",
+      "ctx_in": 1000000,
+      "ctx_out": 128000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/glm-5.3",
+      "api_id": "glm-5.3",
+      "label": "GLM-5.3",
+      "ctx_in": 1000000,
+      "ctx_out": 64000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/glm-5.3-flash",
+      "api_id": "glm-5.3-flash",
+      "label": "GLM-5.3-Flash",
+      "ctx_in": 1000000,
+      "ctx_out": 131072,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/glm-5.2",
+      "api_id": "glm-5.2",
+      "label": "GLM-5.2",
+      "ctx_in": 1000000,
+      "ctx_out": 64000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/kimi-k3.1-pro",
+      "api_id": "kimi-k3.1-pro",
+      "label": "Kimi-K3.1-Pro",
+      "ctx_in": 1000000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/kimi-k3-1",
+      "api_id": "kimi-k3-1",
+      "label": "Kimi-K3",
+      "ctx_in": 1000000,
+      "ctx_out": 32000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/kimi-k2.8-preview",
+      "api_id": "kimi-k2.8-preview",
+      "label": "Kimi-K2.8-Preview",
+      "ctx_in": 1000000,
+      "ctx_out": 64000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/space-bunny",
+      "api_id": "space-bunny",
+      "label": "Space-Bunny",
+      "ctx_in": 1000000,
+      "ctx_out": 128000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/minimax-m3.1-flash",
+      "api_id": "minimax-m3.1-flash",
+      "label": "MiniMax-M3.1-Flash",
+      "ctx_in": 1000000,
+      "ctx_out": 128000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/deepseek-v4-pro",
+      "api_id": "deepseek-v4-pro",
+      "label": "DeepSeek-V4-Pro",
+      "ctx_in": 1000000,
+      "ctx_out": 128000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/step-5-preview",
+      "api_id": "step-5-preview",
+      "label": "Step-5-Preview",
+      "ctx_in": 1000000,
+      "ctx_out": 64000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    },
+    {
+      "id": "buddy/mimo-v2.6-pro",
+      "api_id": "mimo-v2.6-pro",
+      "label": "Xiaomi MiMo-V2.6-Pro",
+      "ctx_in": 1000000,
+      "ctx_out": 128000,
+      "caps": [
+        "chat",
+        "long_form",
+        "json",
+        "tools",
+        "reasoning"
+      ],
+      "price": {
+        "input": 0.0,
+        "output": 0.0,
+        "cached_input": 0.0
+      },
+      "quality": {
+        "long_form": 4,
+        "prose": 4,
+        "json": 4,
+        "planning": 4
+      }
+    }
+  ],
+  "quirks": {
+    "vendor": "codebuddy"
+  },
+  "notes": "由厂商直连侧载生成：凭据读自 JetHub 落盘的 credentials.yaml，请求直接发厂商、不经 JetHub 网关。重启覆盖，不要手改。关掉：SNEVOL_VENDOR_DIRECT=0。"
+}

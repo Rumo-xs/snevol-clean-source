@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "snevol/chapter.plan",
+  "title": "章节计划",
+  "description": "Architect 节点产出、Writer 节点消费的核心契约。产物落在 outline/vNN/chNNN.plan.json。",
+  "type": "object",
+  "required": ["chapter_id", "title", "goal", "scenes"],
+  "additionalProperties": false,
+  "properties": {
+    "chapter_id": {
+      "type": "string",
+      "pattern": "^ch[0-9]{3}$",
+      "description": "章 id，固定三位，便于排序与跨卷引用"
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "pov": {
+      "type": "string",
+      "description": "主视角角色 id，必须在 blueprint/characters.json 中存在"
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 1,
+      "description": "本章要推进的主线目标；写不出这句说明这章不该存在"
+    },
+    "debts": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "本章要偿还的伏笔 id，对应 continuity/ledger.json"
+    },
+    "target_words": { "type": "integer", "minimum": 300, "default": 3000 },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "location", "time", "intent"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "location": { "type": "string" },
+          "time": { "type": "string", "description": "故事内时间，需与 timeline 单调一致" },
+          "present": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "在场角色 id。Writer 只加载这些人的角色卡"
+          },
+          "intent": { "type": "string", "description": "本场要发生什么" },
+          "turn": { "type": "string", "description": "本场结束时局面如何改变；没变化就是废场" },
+          "hooks": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "埋设的伏笔 id，写入 ledger 待回收"
+          }
+        }
+      }
+    }
+  }
+}

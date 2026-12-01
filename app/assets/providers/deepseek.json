@@ -1,0 +1,29 @@
+{
+  "id": "deepseek",
+  "label": "DeepSeek",
+  "protocol": "openai",
+  "base_url": "https://api.deepseek.com/v1",
+  "auth": { "type": "bearer", "key_ref": "DEEPSEEK_API_KEY" },
+  "models": [
+    {
+      "id": "deepseek-chat",
+      "label": "DeepSeek Chat",
+      "ctx_in": 131072,
+      "ctx_out": 8192,
+      "caps": ["chat", "long_form", "json", "tools", "planning"],
+      "price": { "input": 0.28, "output": 0.42, "cached_input": 0.028 },
+      "quality": { "planning": 4, "prose": 4, "json": 4, "long_form": 4 }
+    },
+    {
+      "id": "deepseek-reasoner",
+      "label": "DeepSeek Reasoner",
+      "ctx_in": 131072,
+      "ctx_out": 65536,
+      "caps": ["chat", "json", "planning", "reasoning"],
+      "price": { "input": 0.28, "output": 0.42, "cached_input": 0.028 },
+      "quality": { "planning": 5, "prose": 3, "json": 4, "long_form": 3 }
+    }
+  ],
+  "quirks": { "max_tokens_field": "max_tokens", "stream_usage": true, "json_mode": "native" },
+  "notes": "价格为参考值（USD / 1M tokens），以官网为准。"
+}

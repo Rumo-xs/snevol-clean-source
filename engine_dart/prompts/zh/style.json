@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "_note": "文风锚点的外层模板。数字由 style.dart 算好，这里只管怎么说这句话。",
+  "slots": {
+    "frag.style.anchor": "【文风锚点】{{line}}。照着这个手感写，不要突然变文雅或变简陋。",
+    "frag.style.phrases": "。口癖：{{list}}（保留）",
+    "frag.style.tics": "。**避免这些句式模板：{{list}}**——它们在这本书里被用滥了，换别的写法"
+  }
+}

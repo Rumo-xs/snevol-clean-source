@@ -1,0 +1,29 @@
+{
+  "id": "siliconflow",
+  "label": "SiliconFlow（聚合）",
+  "protocol": "openai",
+  "base_url": "https://api.siliconflow.cn/v1",
+  "auth": { "type": "bearer", "key_ref": "SILICONFLOW_API_KEY" },
+  "models": [
+    {
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "label": "DeepSeek V3.2（SF）",
+      "ctx_in": 131072,
+      "ctx_out": 8192,
+      "caps": ["chat", "long_form", "json", "tools", "planning"],
+      "price": { "input": 0.27, "output": 0.42, "cached_input": 0.027 },
+      "quality": { "planning": 4, "prose": 4, "json": 4, "long_form": 4 }
+    },
+    {
+      "id": "Qwen/Qwen3-235B-A22B-Instruct",
+      "label": "Qwen3 235B（SF）",
+      "ctx_in": 131072,
+      "ctx_out": 8192,
+      "caps": ["chat", "long_form", "json"],
+      "price": { "input": 0.35, "output": 1.4, "cached_input": 0.035 },
+      "quality": { "planning": 3, "prose": 4, "json": 4, "long_form": 4 }
+    }
+  ],
+  "quirks": { "max_tokens_field": "max_tokens", "stream_usage": true, "json_mode": "native" },
+  "notes": "国内直连稳定，一个 key 覆盖多家开源模型。价格为参考值。"
+}

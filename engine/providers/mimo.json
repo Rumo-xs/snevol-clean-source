@@ -1,0 +1,55 @@
+{
+  "id": "mimo",
+  "label": "小米 MiMo",
+  "protocol": "mimo",
+  "base_url": "https://api.xiaomimimo.com/v1",
+  "enabled": true,
+  "notes": "语音合成走 /chat/completions；声音克隆的参考音频放在 audio.voice（base64），克隆并发 1。",
+  "auth": {
+    "type": "header",
+    "header": "api-key",
+    "prefix": "",
+    "key_ref": "MIMO_API_KEY"
+  },
+  "models": [],
+  "tts": {
+    "protocol": "mimo-chat",
+    "path": "/chat/completions",
+    "formats": ["mp3", "wav"],
+    "models": [
+      {
+        "id": "mimo-v2.5-tts",
+        "label": "语音合成",
+        "hint": "9 个预置音色，适合旁白与常规对白",
+        "voices": [
+          {"id": "mimo_default", "label": "默认", "gender": "neutral"},
+          {"id": "冰糖", "label": "冰糖", "gender": "female"},
+          {"id": "茉莉", "label": "茉莉", "gender": "female"},
+          {"id": "苏打", "label": "苏打", "gender": "female"},
+          {"id": "白桦", "label": "白桦", "gender": "male"},
+          {"id": "Mia", "label": "Mia", "gender": "female"},
+          {"id": "Chloe", "label": "Chloe", "gender": "female"},
+          {"id": "Milo", "label": "Milo", "gender": "male"},
+          {"id": "Dean", "label": "Dean", "gender": "male"}
+        ],
+        "concurrency": 3
+      },
+      {
+        "id": "mimo-v2.5-tts-voiceclone",
+        "label": "声音克隆",
+        "hint": "上传 5–30 秒 mp3/wav 作参考；接口限制 1 并发",
+        "voices": [],
+        "concurrency": 1,
+        "requires_sample": true
+      },
+      {
+        "id": "mimo-v2.5-tts-voicedesign",
+        "label": "音色设计",
+        "hint": "用一句话描述声音，由模型生成音色",
+        "voices": [],
+        "concurrency": 2,
+        "requires_prompt": true
+      }
+    ]
+  }
+}

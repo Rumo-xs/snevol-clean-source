@@ -1,0 +1,3290 @@
+{
+ "id": "jethub",
+ "label": "JetHub（内置）",
+ "protocol": "openai",
+ "base_url": "http://127.0.0.1:8399/v1",
+ "auth": {
+  "type": "bearer",
+  "key_ref": "JETHUB_API_KEY"
+ },
+ "models": [
+  {
+   "id": "buddy/hy4-preview",
+   "api_id": "buddy/hy4-preview",
+   "label": "Hy4 preview · x0.29",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/hy3",
+   "api_id": "buddy/hy3",
+   "label": "Hy3 · x0.00→免费",
+   "ctx_in": 192000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/hy3-x",
+   "api_id": "buddy/hy3-x",
+   "label": "Hy3 · x0.05 X",
+   "ctx_in": 192000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/deepseek-v4.1-flash",
+   "api_id": "buddy/deepseek-v4.1-flash",
+   "label": "DeepSeek-V4.1-Flash · x0.11",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/deepseek-v4-pro",
+   "api_id": "buddy/deepseek-v4-pro",
+   "label": "DeepSeek-V4-Pro · x0.51",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/deepseek-v4-flash",
+   "api_id": "buddy/deepseek-v4-flash",
+   "label": "Deepseek-V4-Flash · x0.17",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/glm-5.3",
+   "api_id": "buddy/glm-5.3",
+   "label": "GLM-5.3 · x0.69",
+   "ctx_in": 1000000,
+   "ctx_out": 48000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/glm-5.3-flash",
+   "api_id": "buddy/glm-5.3-flash",
+   "label": "GLM-5.3-Flash · x0.08",
+   "ctx_in": 200000,
+   "ctx_out": 48000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/glm-5.2",
+   "api_id": "buddy/glm-5.2",
+   "label": "GLM-5.2 · x0.79",
+   "ctx_in": 1000000,
+   "ctx_out": 48000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/glm-5.1",
+   "api_id": "buddy/glm-5.1",
+   "label": "GLM-5.1",
+   "ctx_in": 200000,
+   "ctx_out": 48000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/glm-5v-turbo",
+   "api_id": "buddy/glm-5v-turbo",
+   "label": "GLM-5V-Turbo",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/kimi-k3-1",
+   "api_id": "buddy/kimi-k3-1",
+   "label": "Kimi-K3 · x1.62",
+   "ctx_in": 1000000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/kimi-k2.8-preview",
+   "api_id": "buddy/kimi-k2.8-preview",
+   "label": "Kimi-K2.8-Preview · x0.77",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/kimi-k2.7",
+   "api_id": "buddy/kimi-k2.7",
+   "label": "Kimi-K2.7",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/kimi-k2.6",
+   "api_id": "buddy/kimi-k2.6",
+   "label": "Kimi-K2.6",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/minimax-m3",
+   "api_id": "buddy/minimax-m3",
+   "label": "MiniMax-M3",
+   "ctx_in": 512000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/step-5-preview",
+   "api_id": "buddy/step-5-preview",
+   "label": "Step-5-Preview · x0.33",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/kimi-k3.1-pro",
+   "api_id": "buddy/kimi-k3.1-pro",
+   "label": "Kimi-K3.1-Pro · x0.97",
+   "ctx_in": 1000000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/space-bunny",
+   "api_id": "buddy/space-bunny",
+   "label": "Space-Bunny · x0.08",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/minimax-m3.1-flash",
+   "api_id": "buddy/minimax-m3.1-flash",
+   "label": "MiniMax-M3.1-Flash · x0.08",
+   "ctx_in": 512000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/mimo-v2.6-pro",
+   "api_id": "buddy/mimo-v2.6-pro",
+   "label": "Xiaomi MiMo-V2.6-Pro · x0.13",
+   "ctx_in": 262144,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/hy4-preview-x",
+   "api_id": "buddy/hy4-preview-x",
+   "label": "Hy4 preview · x0.29 X",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/glm-5.0",
+   "api_id": "buddy/glm-5.0",
+   "label": "GLM-5.0 · x0.80",
+   "ctx_in": 200000,
+   "ctx_out": 48000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/glm-4.7",
+   "api_id": "buddy/glm-4.7",
+   "label": "GLM-4.7 · x0.23",
+   "ctx_in": 200000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/glm-4.6",
+   "api_id": "buddy/glm-4.6",
+   "label": "GLM-4.6 · x0.23",
+   "ctx_in": 200000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/glm-4.6v",
+   "api_id": "buddy/glm-4.6v",
+   "label": "GLM-4.6V · x0.11",
+   "ctx_in": 200000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/minimax-m2.5",
+   "api_id": "buddy/minimax-m2.5",
+   "label": "MiniMax-M2.5 · x0.18",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/kimi-k2.5",
+   "api_id": "buddy/kimi-k2.5",
+   "label": "Kimi-K2.5 · x0.45",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/kimi-k2-thinking",
+   "api_id": "buddy/kimi-k2-thinking",
+   "label": "Kimi-K2-Thinking · x0.54",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/deepseek-v3-2-volc",
+   "api_id": "buddy/deepseek-v3-2-volc",
+   "label": "DeepSeek-V3.2 · x0.29",
+   "ctx_in": 163840,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/hunyuan-2.0-thinking",
+   "api_id": "buddy/hunyuan-2.0-thinking",
+   "label": "Hunyuan-2.0-Thinking · x0.04",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "tools",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "buddy/hunyuan-chat",
+   "api_id": "buddy/hunyuan-chat",
+   "label": "Hunyuan-Turbos",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "tools"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 4,
+    "prose": 4,
+    "json": 4,
+    "planning": 4
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/auto",
+   "api_id": "qodercn/auto",
+   "label": "Auto · x0.5",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/qmodel_38max",
+   "api_id": "qodercn/qmodel_38max",
+   "label": "Qwen3.8-Max · x0.5",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/qfmodel",
+   "api_id": "qodercn/qfmodel",
+   "label": "Qwen3.8-Flash · 免费",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/qmodel_latest",
+   "api_id": "qodercn/qmodel_latest",
+   "label": "Qwen3.7-Max · x0.5",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/qmodel",
+   "api_id": "qodercn/qmodel",
+   "label": "Qwen3.7-Plus · x0.1",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/q37fmodel",
+   "api_id": "qodercn/q37fmodel",
+   "label": "Qwen3.7-Flash · x0.1",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/dmodel",
+   "api_id": "qodercn/dmodel",
+   "label": "DeepSeek-V4-Pro · x0.5",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/dfmodel",
+   "api_id": "qodercn/dfmodel",
+   "label": "DeepSeek-Flash · x0.1",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/gmodel",
+   "api_id": "qodercn/gmodel",
+   "label": "GLM-5.3 · x0.8",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/gfmodel",
+   "api_id": "qodercn/gfmodel",
+   "label": "GLM-5.3-Flash · x0.1",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/gm51model",
+   "api_id": "qodercn/gm51model",
+   "label": "GLM-5.2 · x0.6",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/kmodel_latest",
+   "api_id": "qodercn/kmodel_latest",
+   "label": "Kimi-K3 · x1.4",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/kmodel",
+   "api_id": "qodercn/kmodel",
+   "label": "Kimi-K2.8-Preview · x0.8",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "qodercn/mmodel",
+   "api_id": "qodercn/mmodel",
+   "label": "MiniMax-M2.7 · x0.2",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/Doubao-Seed-Code",
+   "api_id": "trae/Doubao-Seed-Code",
+   "label": "Seed-Code · x0.12→x0.06",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/Doubao-Seed-2.0-Code",
+   "api_id": "trae/Doubao-Seed-2.0-Code",
+   "label": "Doubao-Seed-2.0-Code · x0.39",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/glm-5.1",
+   "api_id": "trae/glm-5.1",
+   "label": "GLM-5.1 · x0.83",
+   "ctx_in": 200000,
+   "ctx_out": 48000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/glm-5v-turbo",
+   "api_id": "trae/glm-5v-turbo",
+   "label": "GLM-5V-Turbo · x0.51",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/glm-5",
+   "api_id": "trae/glm-5",
+   "label": "GLM-5 · x0.7",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/DeepSeek-V4-Flash",
+   "api_id": "trae/DeepSeek-V4-Flash",
+   "label": "DeepSeek-V4-Flash · x0.2",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/DeepSeek-V4-Pro",
+   "api_id": "trae/DeepSeek-V4-Pro",
+   "label": "DeepSeek-V4-Pro · x0.72",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/kimi-k2.6",
+   "api_id": "trae/kimi-k2.6",
+   "label": "Kimi-K2.6 · x0.75",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/kimi-k2.5",
+   "api_id": "trae/kimi-k2.5",
+   "label": "Kimi-K2.5 · x0.48",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/minimax-m2.7",
+   "api_id": "trae/minimax-m2.7",
+   "label": "MiniMax-M2.7 · x0.27",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/qwen-3.6-plus",
+   "api_id": "trae/qwen-3.6-plus",
+   "label": "Qwen3.6-Plus · x0.26",
+   "ctx_in": 262144,
+   "ctx_out": 32768,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/qwen-3.5",
+   "api_id": "trae/qwen-3.5",
+   "label": "Qwen3.5-Plus · x0.26",
+   "ctx_in": 262144,
+   "ctx_out": 32768,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/Doubao-Seed-2.1-Turbo",
+   "api_id": "trae/Doubao-Seed-2.1-Turbo",
+   "label": "Seed-2.1-Turbo · x0.4→x0.2",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/Doubao-Seed-2.1-Pro",
+   "api_id": "trae/Doubao-Seed-2.1-Pro",
+   "label": "Seed-2.1-Pro-0915 · x0.8",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/Doubao-Seed-Evolving",
+   "api_id": "trae/Doubao-Seed-Evolving",
+   "label": "Seed-Evolving · x0.8",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/glm-5.3-flash",
+   "api_id": "trae/glm-5.3-flash",
+   "label": "GLM-5.3-Flash · x0.08",
+   "ctx_in": 200000,
+   "ctx_out": 48000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/glm-5.3-flashx",
+   "api_id": "trae/glm-5.3-flashx",
+   "label": "GLM-5.3-FlashX · x0.31",
+   "ctx_in": 200000,
+   "ctx_out": 48000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/glm-5.3",
+   "api_id": "trae/glm-5.3",
+   "label": "GLM-5.3 · x0.78",
+   "ctx_in": 1000000,
+   "ctx_out": 48000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/deepseek-v4.1-flash",
+   "api_id": "trae/deepseek-v4.1-flash",
+   "label": "DeepSeek-V4.1-Flash · x0.12→x0.06",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/DeepSeek-V4-Pro-Official",
+   "api_id": "trae/DeepSeek-V4-Pro-Official",
+   "label": "DeepSeek-V4-Pro · x0.72",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/kimi-k3.1-pro",
+   "api_id": "trae/kimi-k3.1-pro",
+   "label": "Kimi-K3.1-Pro · x1.2",
+   "ctx_in": 1000000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/kimi-k3",
+   "api_id": "trae/kimi-k3",
+   "label": "Kimi-K3 · x1.83",
+   "ctx_in": 1000000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/mimo-v2.6-flash",
+   "api_id": "trae/mimo-v2.6-flash",
+   "label": "MiMo-V2.6-Flash · x0.06",
+   "ctx_in": 262144,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/mimo-v2.6-pro",
+   "api_id": "trae/mimo-v2.6-pro",
+   "label": "MiMo-V2.6-Pro · x0.15",
+   "ctx_in": 262144,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/minimax-m3.1-flash",
+   "api_id": "trae/minimax-m3.1-flash",
+   "label": "MiniMax-M3.1-Flash · x0.09",
+   "ctx_in": 512000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/minimax-m3",
+   "api_id": "trae/minimax-m3",
+   "label": "MiniMax-M3 · x0.26",
+   "ctx_in": 512000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/step-5-preview",
+   "api_id": "trae/step-5-preview",
+   "label": "Step-5-Preview · x0.48",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/qwen3.8-flash",
+   "api_id": "trae/qwen3.8-flash",
+   "label": "Qwen3.8-Flash · x0.08",
+   "ctx_in": 262144,
+   "ctx_out": 32768,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/qwen3.8-max",
+   "api_id": "trae/qwen3.8-max",
+   "label": "Qwen3.8-Max · x1.5",
+   "ctx_in": 262144,
+   "ctx_out": 32768,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/deepseek-V3",
+   "api_id": "trae/deepseek-V3",
+   "label": "DeepSeek-V3 · x0.25",
+   "ctx_in": 163840,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/doubao-2.0-mini",
+   "api_id": "trae/doubao-2.0-mini",
+   "label": "doubao-2.0-mini",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/deepseek-V3.1",
+   "api_id": "trae/deepseek-V3.1",
+   "label": "DeepSeek-V3.1-Terminus · x0.5",
+   "ctx_in": 163840,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/code-review-judge",
+   "api_id": "trae/code-review-judge",
+   "label": "DeepSeek-V3.1-Terminus",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/glm-4.7",
+   "api_id": "trae/glm-4.7",
+   "label": "GLM-4.7 · x0.38",
+   "ctx_in": 200000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "trae/multimodal_image_kimi-k2.5",
+   "api_id": "trae/multimodal_image_kimi-k2.5",
+   "label": "Kimi-K2.5 · x0.75",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "opencode/big-pickle",
+   "api_id": "opencode/big-pickle",
+   "label": "Big Pickle",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "opencode/mimo-v2.6-flash-free",
+   "api_id": "opencode/mimo-v2.6-flash-free",
+   "label": "MiMo-V2.6-Flash Free",
+   "ctx_in": 262144,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "opencode/nemotron-3.5-lightning-free",
+   "api_id": "opencode/nemotron-3.5-lightning-free",
+   "label": "Nemotron 3.5 Lightning Free",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": false
+  },
+  {
+   "id": "aggregate/auto",
+   "api_id": "aggregate/auto",
+   "label": "Auto（聚合 · 跨渠道）",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/deepseek-v4-pro",
+   "api_id": "aggregate/deepseek-v4-pro",
+   "label": "DeepSeek V4 Pro · 最低 x0.51",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-5-3",
+   "api_id": "aggregate/glm-5-3",
+   "label": "GLM-5.3 · 最低 x0.69",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-5-3-flash",
+   "api_id": "aggregate/glm-5-3-flash",
+   "label": "GLM-5.3-Flash · 最低 x0.08",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/deepseek-v4-1-flash",
+   "api_id": "aggregate/deepseek-v4-1-flash",
+   "label": "DeepSeek V4.1 Flash · 最低 x0.06",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/deepseek-v4-flash",
+   "api_id": "aggregate/deepseek-v4-flash",
+   "label": "DeepSeek V4 Flash · 最低 x0.17",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-4-7",
+   "api_id": "aggregate/glm-4-7",
+   "label": "glm-4-7 · 最低 x0.23",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-5-1",
+   "api_id": "aggregate/glm-5-1",
+   "label": "GLM-5.1 · 最低 x0.83",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-5-2",
+   "api_id": "aggregate/glm-5-2",
+   "label": "GLM-5.2 · 最低 x0.79",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-5v-turbo",
+   "api_id": "aggregate/glm-5v-turbo",
+   "label": "GLM-5V-Turbo · 最低 x0.51",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/kimi-k2-5",
+   "api_id": "aggregate/kimi-k2-5",
+   "label": "Kimi-K2.5 · 最低 x0.45",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/kimi-k2-6",
+   "api_id": "aggregate/kimi-k2-6",
+   "label": "Kimi-K2.6 · 最低 x0.75",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/kimi-k2-8-preview",
+   "api_id": "aggregate/kimi-k2-8-preview",
+   "label": "Kimi-K2.8-Preview · 最低 x0.77",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/kimi-k3",
+   "api_id": "aggregate/kimi-k3",
+   "label": "Kimi-K3 · 最低 x1.83",
+   "ctx_in": 1000000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/kimi-k3-1-pro",
+   "api_id": "aggregate/kimi-k3-1-pro",
+   "label": "kimi-k3-1-pro · 最低 x0.97",
+   "ctx_in": 1000000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/mimo-v2-6-pro",
+   "api_id": "aggregate/mimo-v2-6-pro",
+   "label": "mimo-v2-6-pro · 最低 x0.13",
+   "ctx_in": 262144,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/minimax-m2-7",
+   "api_id": "aggregate/minimax-m2-7",
+   "label": "MiniMax-M2.7 · 最低 x0.27",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/minimax-m3",
+   "api_id": "aggregate/minimax-m3",
+   "label": "MiniMax-M3 · 最低 x0.26",
+   "ctx_in": 512000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/minimax-m3-1-flash",
+   "api_id": "aggregate/minimax-m3-1-flash",
+   "label": "minimax-m3-1-flash · 最低 x0.08",
+   "ctx_in": 512000,
+   "ctx_out": 128000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/qwen3-8-flash",
+   "api_id": "aggregate/qwen3-8-flash",
+   "label": "Qwen3.8-Flash · 最低 x0.08",
+   "ctx_in": 262144,
+   "ctx_out": 32768,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/qwen3-8-max",
+   "api_id": "aggregate/qwen3-8-max",
+   "label": "Qwen3.8-Max · 最低 x1.5",
+   "ctx_in": 262144,
+   "ctx_out": 32768,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/step-5-preview",
+   "api_id": "aggregate/step-5-preview",
+   "label": "step-5-preview · 最低 x0.33",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/code-review-judge",
+   "api_id": "aggregate/code-review-judge",
+   "label": "code-review-judge",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/deepseek-v3",
+   "api_id": "aggregate/deepseek-v3",
+   "label": "deepseek-v3 · 最低 x0.25",
+   "ctx_in": 163840,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/deepseek-v3-1",
+   "api_id": "aggregate/deepseek-v3-1",
+   "label": "deepseek-v3-1 · 最低 x0.5",
+   "ctx_in": 163840,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/deepseek-v3-2-volc",
+   "api_id": "aggregate/deepseek-v3-2-volc",
+   "label": "deepseek-v3-2-volc · 最低 x0.29",
+   "ctx_in": 163840,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/deepseek-v4-pro-official",
+   "api_id": "aggregate/deepseek-v4-pro-official",
+   "label": "deepseek-v4-pro-official · 最低 x0.72",
+   "ctx_in": 1000000,
+   "ctx_out": 50000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/doubao-2-0-mini",
+   "api_id": "aggregate/doubao-2-0-mini",
+   "label": "doubao-2-0-mini",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/doubao-seed-2-0-code",
+   "api_id": "aggregate/doubao-seed-2-0-code",
+   "label": "doubao-seed-2-0-code · 最低 x0.39",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/doubao-seed-2-1-pro",
+   "api_id": "aggregate/doubao-seed-2-1-pro",
+   "label": "doubao-seed-2-1-pro · 最低 x0.8",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/doubao-seed-2-1-turbo",
+   "api_id": "aggregate/doubao-seed-2-1-turbo",
+   "label": "doubao-seed-2-1-turbo · 最低 x0.2",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/doubao-seed-code",
+   "api_id": "aggregate/doubao-seed-code",
+   "label": "doubao-seed-code · 最低 x0.06",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/doubao-seed-evolving",
+   "api_id": "aggregate/doubao-seed-evolving",
+   "label": "doubao-seed-evolving · 最低 x0.8",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-4-6",
+   "api_id": "aggregate/glm-4-6",
+   "label": "glm-4-6 · 最低 x0.23",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-4-6v",
+   "api_id": "aggregate/glm-4-6v",
+   "label": "glm-4-6v · 最低 x0.11",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-5",
+   "api_id": "aggregate/glm-5",
+   "label": "GLM-5 · 最低 x0.7",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-5-0",
+   "api_id": "aggregate/glm-5-0",
+   "label": "glm-5-0 · 最低 x0.8",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/glm-5-3-flashx",
+   "api_id": "aggregate/glm-5-3-flashx",
+   "label": "glm-5-3-flashx · 最低 x0.31",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/hunyuan-2-0-thinking",
+   "api_id": "aggregate/hunyuan-2-0-thinking",
+   "label": "hunyuan-2-0-thinking · 最低 x0.04",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/hunyuan-chat",
+   "api_id": "aggregate/hunyuan-chat",
+   "label": "hunyuan-chat",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/hy3",
+   "api_id": "aggregate/hy3",
+   "label": "Hy3 · 最低 免费",
+   "ctx_in": 192000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/hy3-x",
+   "api_id": "aggregate/hy3-x",
+   "label": "Hy3 X",
+   "ctx_in": 192000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/hy4-preview",
+   "api_id": "aggregate/hy4-preview",
+   "label": "Hy4 Preview · 最低 x0.29",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/hy4-preview-x",
+   "api_id": "aggregate/hy4-preview-x",
+   "label": "hy4-preview-x",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/kimi-k2-7",
+   "api_id": "aggregate/kimi-k2-7",
+   "label": "Kimi-K2.7",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/kimi-k2-thinking",
+   "api_id": "aggregate/kimi-k2-thinking",
+   "label": "kimi-k2-thinking · 最低 x0.54",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json",
+    "reasoning"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/kimi-k3-1",
+   "api_id": "aggregate/kimi-k3-1",
+   "label": "Kimi-K3-1 · 最低 x1.62",
+   "ctx_in": 1000000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/mimo-v2-6-flash",
+   "api_id": "aggregate/mimo-v2-6-flash",
+   "label": "mimo-v2-6-flash · 最低 x0.06",
+   "ctx_in": 262144,
+   "ctx_out": 65536,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/minimax-m2-5",
+   "api_id": "aggregate/minimax-m2-5",
+   "label": "minimax-m2-5 · 最低 x0.18",
+   "ctx_in": 200000,
+   "ctx_out": 64000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/multimodal_image_kimi-k2-5",
+   "api_id": "aggregate/multimodal_image_kimi-k2-5",
+   "label": "multimodal_image_kimi-k2-5 · 最低 x0.75",
+   "ctx_in": 256000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/qwen-3-5",
+   "api_id": "aggregate/qwen-3-5",
+   "label": "qwen-3-5 · 最低 x0.26",
+   "ctx_in": 262144,
+   "ctx_out": 32768,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/qwen-3-6-plus",
+   "api_id": "aggregate/qwen-3-6-plus",
+   "label": "qwen-3-6-plus · 最低 x0.26",
+   "ctx_in": 262144,
+   "ctx_out": 32768,
+   "caps": [
+    "chat",
+    "long_form",
+    "json"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "aggregate/space-bunny",
+   "api_id": "aggregate/space-bunny",
+   "label": "space-bunny · 最低 x0.08",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  },
+  {
+   "id": "jet-hub-auto/auto",
+   "api_id": "jet-hub-auto/auto",
+   "label": "Auto（临期优先 · 整池）",
+   "ctx_in": 128000,
+   "ctx_out": 32000,
+   "caps": [
+    "chat"
+   ],
+   "price": {
+    "input": 0.0,
+    "output": 0.0,
+    "cached_input": 0.0
+   },
+   "quality": {
+    "long_form": 3,
+    "prose": 3,
+    "json": 3,
+    "planning": 3
+   },
+   "deprecated": true
+  }
+ ],
+ "quirks": {
+  "stream_usage": true,
+  "json_mode": "native",
+  "reasoning_effort": "low"
+ },
+ "notes": "由引擎侧载自动生成：目录来自宿主的 /v1/models，不要手改，重启即被覆盖。workbuddy/*（国际版）实测 400，已排除；buddy/*（国内版）保留。"
+}

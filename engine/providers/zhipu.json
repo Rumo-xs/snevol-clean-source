@@ -1,0 +1,29 @@
+{
+  "id": "zhipu",
+  "label": "智谱 GLM",
+  "protocol": "openai",
+  "base_url": "https://open.bigmodel.cn/api/paas/v4",
+  "auth": { "type": "bearer", "key_ref": "ZHIPU_API_KEY" },
+  "models": [
+    {
+      "id": "glm-5.3",
+      "label": "GLM-5.3",
+      "ctx_in": 262144,
+      "ctx_out": 32768,
+      "caps": ["chat", "long_form", "json", "tools", "planning", "reasoning"],
+      "price": { "input": 0.6, "output": 2.2, "cached_input": 0.11 },
+      "quality": { "planning": 4, "prose": 4, "json": 5, "long_form": 4 }
+    },
+    {
+      "id": "glm-4.6",
+      "label": "GLM-4.6",
+      "ctx_in": 200000,
+      "ctx_out": 16384,
+      "caps": ["chat", "long_form", "json", "tools"],
+      "price": { "input": 0.6, "output": 2.2, "cached_input": 0.11 },
+      "quality": { "planning": 4, "prose": 4, "json": 4, "long_form": 4 }
+    }
+  ],
+  "quirks": { "max_tokens_field": "max_tokens", "stream_usage": true, "json_mode": "native" },
+  "notes": "JSON 结构化输出稳定，适合做章节计划与剧本解析。价格为参考值。"
+}
